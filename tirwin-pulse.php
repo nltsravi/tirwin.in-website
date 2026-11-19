@@ -1,6 +1,6 @@
 <?php include('include/header.php'); ?>
 <?php
-$issueDate = "02 November 2026";
+$issueDate = "19 November 2026";
 ?>
 <style>
     /* Newsletter Container Styling inside Website Page */
@@ -317,19 +317,19 @@ $issueDate = "02 November 2026";
 
                                             <div class="newsletter-article-card">
                                                 <div class="newsletter-article-title">
-                                                    <a href="pulse/1793603282/global-macro-radar.php">Carriers' November Rate Hikes Doomed Say Analysts as Demand Goes Flat: Ocean Liners Push GRIs and Tactical Blank Sailings Amid Softening Spot Rates and Extended Cape Route Steaming Costs</a>
+                                                    <a href="pulse/1795103120/global-macro-radar.php">More Shipper Pain on the Way as Ocean Carriers Levy Aggressive Peak Season Surcharges (PSS) Amid Lingering Cape Route Diversions & Spot Rate Volatility</a>
                                                 </div>
                                                 <div class="newsletter-tag-container">
                                                     <span class="newsletter-tag">Global Trade Winds</span>
                                                     <span class="newsletter-tag">Ocean Freight Rates</span>
-                                                    <span class="newsletter-tag">Indian Exporters</span>
+                                                    <span class="newsletter-tag">Peak Season Surcharge</span>
                                                 </div>
                                                 <p class="newsletter-article-text">
-                                                    <strong>Global Pulse:</strong> Global ocean container spot rates softened entering November 2026 as post-Golden Week volumes tapered. Desperate to prop up pricing ahead of 2027 contract talks, major liner alliances pushed November 1 GRIs of up to $1,000/FEU backed by tactical blank sailings of 15%–20%. Meanwhile, Cape of Good Hope detours keep bunker fuel surcharges high, squeezing margins for Indian exporters at JNPT and Mundra.
+                                                    <strong>Global Pulse:</strong> As post-peak spot freight rates soften, top ocean carriers are pushing unexpected late-November Peak Season Surcharges (PSS) of $1,000–$1,600/FEU. With Cape of Good Hope detours burning hundreds of additional fuel tonnes per round trip, carriers are unbundling base rates to defend operating margins, exacerbating container deficits and cost inflation for Indian exporters at JNPT and Mundra.
                                                 </p>
                                                 <div class="newsletter-article-footer">
-                                                    <a href="pulse/1793603282/global-macro-radar.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
-                                                    <a href="https://theloadstar.com/carriers-november-rate-hikes-doomed-say-analysts-as-demand-goes-flat/" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
+                                                    <a href="pulse/1795103120/global-macro-radar.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
+                                                    <a href="https://theloadstar.com/more-shipper-pain-on-the-way-as-carriers-levy-new-peak-season-surcharges/" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
                                                 </div>
                                             </div>
 
@@ -340,19 +340,19 @@ $issueDate = "02 November 2026";
 
                                             <div class="newsletter-article-card">
                                                 <div class="newsletter-article-title">
-                                                    <a href="pulse/1793603282/tech-lab.php">Warehouse Orchestration: The Next Great Supply Chain Breakthrough — Synchronizing Multi-Agent Robotics, WES, and Dynamic Workflows Across Modern Fulfillment Centers</a>
+                                                    <a href="pulse/1795103120/tech-lab.php">Blanked Sailings on the Rise & Spot Rates Under Pressure: How AI-Driven Dynamic Network Visibility & Real-Time Booking Engines Protect Freight Forwarders</a>
                                                 </div>
                                                 <div class="newsletter-tag-container">
                                                     <span class="newsletter-tag">Logistics Tech</span>
-                                                    <span class="newsletter-tag">Warehouse Automation</span>
-                                                    <span class="newsletter-tag">AMR Orchestration</span>
+                                                    <span class="newsletter-tag">AI in Logistics</span>
+                                                    <span class="newsletter-tag">Dynamic Visibility</span>
                                                 </div>
                                                 <p class="newsletter-article-text">
-                                                    <strong>Automation Expansion:</strong> As multi-agent robotic fleets (AMRs, AS/RS, autonomous sorters) proliferate, facilities are shifting beyond rigid WMS to intelligent Warehouse Execution Systems (WES) and orchestration platforms. Serving as dynamic "air traffic control," orchestration dynamically allocates tasks in sub-seconds, prevents bottleneck accumulation, and accelerates order throughput by up to 45%.
+                                                    <strong>Automation Expansion:</strong> With carrier alliances withdrawing up to 22% of weekly vessel capacity through rolling blank sailings, forwarders are deploying Agentic AI and predictive visibility platforms. By tracking real-time vessel delays, port bottlenecks, and automated API re-booking options, these systems resolve booking exceptions in seconds and insulate shippers from rollover penalties.
                                                 </p>
                                                 <div class="newsletter-article-footer">
-                                                    <a href="pulse/1793603282/tech-lab.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
-                                                    <a href="https://www.supplychainbrain.com/blogs/1-think-tank/post/40703-warehouse-orchestration-the-next-great-supply-chain-breakthrough" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
+                                                    <a href="pulse/1795103120/tech-lab.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
+                                                    <a href="https://theloadstar.com/blanked-sailings-on-the-rise-with-container-spot-rates-on-a-gentle-decline/" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
                                                 </div>
                                             </div>
 
@@ -363,19 +363,19 @@ $issueDate = "02 November 2026";
 
                                             <div class="newsletter-article-card">
                                                 <div class="newsletter-article-title">
-                                                    <a href="pulse/1793603282/government-policy.php">PM GatiShakti Completes Five Years of Infrastructure Transformation: Over 1,800 Geospatial Data Layers and 400 Projects Worth ₹20.2 Lakh Crore Accelerate Multimodal Logistics</a>
+                                                    <a href="pulse/1795103120/government-policy.php">Sagarmanthan "The Great Oceans Dialogue" Concludes in New Delhi: Setting India's Strategic Blueprint for Maritime Amrit Kaal Vision 2047, Green Ports, and Global Transshipment Hubs</a>
                                                 </div>
                                                 <div class="newsletter-tag-container">
-                                                    <span class="newsletter-tag">PM GatiShakti</span>
-                                                    <span class="newsletter-tag">National Logistics Policy</span>
-                                                    <span class="newsletter-tag">MMLP Infrastructure</span>
+                                                    <span class="newsletter-tag">Sagarmanthan</span>
+                                                    <span class="newsletter-tag">Maritime Amrit Kaal</span>
+                                                    <span class="newsletter-tag">Port Reforms</span>
                                                 </div>
                                                 <p class="newsletter-article-text">
-                                                    <strong>India Focus:</strong> Celebrating its five-year milestone, the PM GatiShakti National Master Plan now integrates over 1,800 GIS data layers across 58 Central Ministries and all 36 States/UTs. The Network Planning Group has appraised 400+ infrastructure projects worth ₹20.23 lakh crore, converging with the National Logistics Policy, ULIP 2.0, and 35 Multi-Modal Logistics Parks to slash transit costs.
+                                                    <strong>India Focus:</strong> The Ministry of Ports, Shipping and Waterways concluded the maiden Sagarmanthan dialogue, outlining actionable milestones under Maritime Amrit Kaal Vision 2047. Backed by PM Modi's vision of a rules-based maritime order, India is fast-tracking deep-water transshipment mega-ports at Vadhavan and Galathea Bay, powered by the Sagarmala Finance Corporation and green hydrogen hubs.
                                                 </p>
                                                 <div class="newsletter-article-footer">
-                                                    <a href="pulse/1793603282/government-policy.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
-                                                    <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2322825" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
+                                                    <a href="pulse/1795103120/government-policy.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
+                                                    <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2074771" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
                                                 </div>
                                             </div>
 
@@ -386,19 +386,19 @@ $issueDate = "02 November 2026";
 
                                             <div class="newsletter-article-card">
                                                 <div class="newsletter-article-title">
-                                                    <a href="pulse/1793603282/global-best-practices.php">Supply Chain Resilience Can Fight the Hidden Cost of Congestion: Proactive Mitigation, Dynamic Rerouting, and Multi-Gateway Buffer Frameworks Deployed by Tier-1 Forwarders</a>
+                                                    <a href="pulse/1795103120/global-best-practices.php">Navigating the Container Freight Rate Slide on Larger Indian Trades: How Agile Forwarders and NVOCCs Deploy Index-Linked Hedging and Sea-Air Multimodal Routing</a>
                                                 </div>
                                                 <div class="newsletter-tag-container">
-                                                    <span class="newsletter-tag">Supply Chain Resilience</span>
-                                                    <span class="newsletter-tag">Port Congestion</span>
-                                                    <span class="newsletter-tag">Dynamic Routing</span>
+                                                    <span class="newsletter-tag">Freight Forwarding</span>
+                                                    <span class="newsletter-tag">Rate Hedging</span>
+                                                    <span class="newsletter-tag">Multimodal Routing</span>
                                                 </div>
                                                 <p class="newsletter-article-text">
-                                                    <strong>Operational Strategy:</strong> To combat billions in hidden demurrage, dwell penalties, and factory stoppages caused by maritime chokepoints, Tier-1 freight forwarders are implementing predictive resilience playbooks. By deploying dynamic dual-gateway routing, inland bonded staging, and sea-air multimodal bridges via Middle Eastern hubs, forwarders preserve supply chain velocity and bypass port congestion.
+                                                    <strong>Operational Strategy:</strong> Facing downward spot rate corrections on outbound trades to Europe and the US East Coast coupled with carrier capacity manipulation, Tier-1 forwarders are abandoning fixed-rate traps. By structuring 60-day index-linked contracts and routing high-value cargo through sea-air multimodal bridges via Dubai and Muscat, forwarders cut transit times by 65% while capping freight risk.
                                                 </p>
                                                 <div class="newsletter-article-footer">
-                                                    <a href="pulse/1793603282/global-best-practices.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
-                                                    <a href="https://www.supplychainbrain.com/blogs/1-think-tank/post/44879-supply-chain-resilience-can-fight-the-hidden-cost-of-congestion" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
+                                                    <a href="pulse/1795103120/global-best-practices.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
+                                                    <a href="https://www.maritimegateway.com/container-freight-rate-slide-on-larger-indian-trades/" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
                                                 </div>
                                             </div>
 
@@ -409,19 +409,19 @@ $issueDate = "02 November 2026";
 
                                             <div class="newsletter-article-card">
                                                 <div class="newsletter-article-title">
-                                                    <a href="pulse/1793603282/talent-bench.php">What 700 Supply Chain Leaders Reveal About the Future of Work: Cultivating the "Hybrid Operator" and Upskilling Frontline Logistics Teams Amid Automation</a>
+                                                    <a href="pulse/1795103120/talent-bench.php">Logistics Skill Council Recognises FFFAI as Strategic Training Partner: Closing the Port-to-Hinterland Skills Mismatch by Certifying the Next-Gen Digital Logistics Workforce</a>
                                                 </div>
                                                 <div class="newsletter-tag-container">
                                                     <span class="newsletter-tag">Logistics Talent</span>
-                                                    <span class="newsletter-tag">Future of Work</span>
+                                                    <span class="newsletter-tag">FFFAI & LSSC</span>
                                                     <span class="newsletter-tag">Hybrid Operator</span>
                                                 </div>
                                                 <p class="newsletter-article-text">
-                                                    <strong>Workforce Trend:</strong> A global survey of 700+ leaders confirms an acute talent deficit as the "Silver Tsunami" retirement wave collides with rapid warehouse automation. Forward-thinking 3PLs and forwarders are abandoning reactive poaching to develop "Hybrid Logistics Operators"—workers proficient in physical cargo handling and digital WES/TMS exception workflows—supported by LSSC apprenticeships.
+                                                    <strong>Workforce Trend:</strong> The Logistics Sector Skill Council has officially partnered with FFFAI to institutionalize formal NSQF-aligned certifications for Customs House Agents and freight forwarders. Addressing critical skills mismatches around ULIP 2.0, e-DO, and faceless customs, the initiative trains "Hybrid Logistics Technicians" to power India's burgeoning multimodal corridors.
                                                 </p>
                                                 <div class="newsletter-article-footer">
-                                                    <a href="pulse/1793603282/talent-bench.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
-                                                    <a href="https://www.supplychainbrain.com/articles/43967-what-700-supply-chain-leaders-reveal-about-the-future-of-work" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
+                                                    <a href="pulse/1795103120/talent-bench.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
+                                                    <a href="https://www.maritimegateway.com/logistics-skill-council-recognises-fffai-as-training-partner/" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
                                                 </div>
                                             </div>
 
@@ -433,16 +433,16 @@ $issueDate = "02 November 2026";
                                                     <tr>
                                                         <td align="center">
                                                             <!-- Feedback Reaction Buttons -->
-                                                            <a href="contact.php?feedback=insightful&issue=48" class="newsletter-feedback-btn" target="_blank">
+                                                            <a href="contact.php?feedback=insightful&issue=49" class="newsletter-feedback-btn" target="_blank">
                                                                 🤩 Insightful
                                                             </a>
-                                                            <a href="contact.php?feedback=good&issue=48" class="newsletter-feedback-btn" target="_blank">
+                                                            <a href="contact.php?feedback=good&issue=49" class="newsletter-feedback-btn" target="_blank">
                                                                 👍 Good
                                                             </a>
-                                                            <a href="contact.php?feedback=okay&issue=48" class="newsletter-feedback-btn" target="_blank">
+                                                            <a href="contact.php?feedback=okay&issue=49" class="newsletter-feedback-btn" target="_blank">
                                                                 😐 Average
                                                             </a>
-                                                            <a href="contact.php?feedback=needs-work&issue=48" class="newsletter-feedback-btn" target="_blank">
+                                                            <a href="contact.php?feedback=needs-work&issue=49" class="newsletter-feedback-btn" target="_blank">
                                                                 👎 Needs Work
                                                             </a>
                                                         </td>
@@ -545,4 +545,3 @@ $issueDate = "02 November 2026";
     <script src="js/functions.js"></script>
 </body>
 </html>
-
