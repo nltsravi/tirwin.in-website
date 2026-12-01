@@ -1,6 +1,6 @@
 <?php include('include/header.php'); ?>
 <?php
-$issueDate = "19 November 2026";
+$issueDate = "01 December 2026";
 ?>
 <style>
     /* Newsletter Container Styling inside Website Page */
@@ -317,19 +317,19 @@ $issueDate = "19 November 2026";
 
                                             <div class="newsletter-article-card">
                                                 <div class="newsletter-article-title">
-                                                    <a href="pulse/1795103120/global-macro-radar.php">More Shipper Pain on the Way as Ocean Carriers Levy Aggressive Peak Season Surcharges (PSS) Amid Lingering Cape Route Diversions & Spot Rate Volatility</a>
+                                                    <a href="pulse/1796102142/global-macro-radar.php">More Pain for India–Gulf Shippers as Booking Curbs, Soaring Spot Rates, and $1,200 Empty Box Return Charges Hit West Coast Exporters</a>
                                                 </div>
                                                 <div class="newsletter-tag-container">
                                                     <span class="newsletter-tag">Global Trade Winds</span>
+                                                    <span class="newsletter-tag">India–Gulf Corridor</span>
                                                     <span class="newsletter-tag">Ocean Freight Rates</span>
-                                                    <span class="newsletter-tag">Peak Season Surcharge</span>
                                                 </div>
                                                 <p class="newsletter-article-text">
-                                                    <strong>Global Pulse:</strong> As post-peak spot freight rates soften, top ocean carriers are pushing unexpected late-November Peak Season Surcharges (PSS) of $1,000–$1,600/FEU. With Cape of Good Hope detours burning hundreds of additional fuel tonnes per round trip, carriers are unbundling base rates to defend operating margins, exacerbating container deficits and cost inflation for Indian exporters at JNPT and Mundra.
+                                                    <strong>Global Pulse:</strong> Mainline booking curbs by Maersk and Hapag-Lloyd have sharply squeezed container space from JNPA and Mundra to Khor Fakkan, Fujairah, and Sohar, pushing CMA CGM spot rates to $6,500–$7,500 per 40ft box. Compounding freight inflation, carriers have imposed empty container return fees of up to $1,200/FEU at Gulftainer’s Sajaa dry port amid acute UAE yard congestion.
                                                 </p>
                                                 <div class="newsletter-article-footer">
-                                                    <a href="pulse/1795103120/global-macro-radar.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
-                                                    <a href="https://theloadstar.com/more-shipper-pain-on-the-way-as-carriers-levy-new-peak-season-surcharges/" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
+                                                    <a href="pulse/1796102142/global-macro-radar.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
+                                                    <a href="https://theloadstar.com/more-pain-for-india-gulf-shippers-as-costly-box-returns-add-to-rising-rates/" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
                                                 </div>
                                             </div>
 
@@ -340,42 +340,42 @@ $issueDate = "19 November 2026";
 
                                             <div class="newsletter-article-card">
                                                 <div class="newsletter-article-title">
-                                                    <a href="pulse/1795103120/tech-lab.php">Blanked Sailings on the Rise & Spot Rates Under Pressure: How AI-Driven Dynamic Network Visibility & Real-Time Booking Engines Protect Freight Forwarders</a>
+                                                    <a href="pulse/1796102142/tech-lab.php">Descartes Launches AI-Enabled Dynamic Spot-Quoting Engine "Descartes Spot" to Compress Freight Forwarder RFQ Turnaround to Under 30 Seconds</a>
                                                 </div>
                                                 <div class="newsletter-tag-container">
                                                     <span class="newsletter-tag">Logistics Tech</span>
-                                                    <span class="newsletter-tag">AI in Logistics</span>
-                                                    <span class="newsletter-tag">Dynamic Visibility</span>
+                                                    <span class="newsletter-tag">API Spot Rating</span>
+                                                    <span class="newsletter-tag">Freight Forwarding</span>
                                                 </div>
                                                 <p class="newsletter-article-text">
-                                                    <strong>Automation Expansion:</strong> With carrier alliances withdrawing up to 22% of weekly vessel capacity through rolling blank sailings, forwarders are deploying Agentic AI and predictive visibility platforms. By tracking real-time vessel delays, port bottlenecks, and automated API re-booking options, these systems resolve booking exceptions in seconds and insulate shippers from rollover penalties.
+                                                    <strong>Automation Expansion:</strong> Descartes Systems Group unveiled cloud-based Descartes Spot™ to help freight forwarders return 90% of customer spot RFQs within 30 seconds instead of hours or days. Powered by live API-driven carrier rates, schedules, surcharges, and automated margin guardrails on the Global Logistics Network, it eliminates manual spreadsheet quoting bottlenecks.
                                                 </p>
                                                 <div class="newsletter-article-footer">
-                                                    <a href="pulse/1795103120/tech-lab.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
-                                                    <a href="https://theloadstar.com/blanked-sailings-on-the-rise-with-container-spot-rates-on-a-gentle-decline/" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
+                                                    <a href="pulse/1796102142/tech-lab.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
+                                                    <a href="https://www.descartes.com/resources/news/new-descartes-spot-solution-helps-freight-forwarders-capture-more-shipment-opportunities" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
                                                 </div>
                                             </div>
 
                                             <!-- SECTION 3 -->
                                             <div class="newsletter-section-header">
-                                                <h2 class="newsletter-section-title">3. Government & Policy</h2>
+                                                <h2 class="newsletter-section-title">3. Government &amp; Policy</h2>
                                             </div>
 
                                             <div class="newsletter-article-card">
                                                 <div class="newsletter-article-title">
-                                                    <a href="pulse/1795103120/government-policy.php">Sagarmanthan "The Great Oceans Dialogue" Concludes in New Delhi: Setting India's Strategic Blueprint for Maritime Amrit Kaal Vision 2047, Green Ports, and Global Transshipment Hubs</a>
+                                                    <a href="pulse/1796102142/government-policy.php">Government Approves ₹4,288 Crore Second Container Terminal at Kamarajar Port (Ennore), Adding 2 Million TEUs Under Maritime India Vision 2030</a>
                                                 </div>
                                                 <div class="newsletter-tag-container">
-                                                    <span class="newsletter-tag">Sagarmanthan</span>
-                                                    <span class="newsletter-tag">Maritime Amrit Kaal</span>
-                                                    <span class="newsletter-tag">Port Reforms</span>
+                                                    <span class="newsletter-tag">Kamarajar Port</span>
+                                                    <span class="newsletter-tag">Maritime Vision 2030</span>
+                                                    <span class="newsletter-tag">Port Infrastructure</span>
                                                 </div>
                                                 <p class="newsletter-article-text">
-                                                    <strong>India Focus:</strong> The Ministry of Ports, Shipping and Waterways concluded the maiden Sagarmanthan dialogue, outlining actionable milestones under Maritime Amrit Kaal Vision 2047. Backed by PM Modi's vision of a rules-based maritime order, India is fast-tracking deep-water transshipment mega-ports at Vadhavan and Galathea Bay, powered by the Sagarmala Finance Corporation and green hydrogen hubs.
+                                                    <strong>India Focus:</strong> The Government of India approved a ₹4,288.26 crore PPP (DBFOT) second container terminal at Kamarajar Port north of Chennai, plus ₹450 crore for capital dredging, adding 2 million TEUs of annual capacity. As national container traffic hits 25.7 million TEUs (projected to reach 40 million TEUs by FY 2030), the expansion decongests South India’s industrial export belt.
                                                 </p>
                                                 <div class="newsletter-article-footer">
-                                                    <a href="pulse/1795103120/government-policy.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
-                                                    <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2074771" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
+                                                    <a href="pulse/1796102142/government-policy.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
+                                                    <a href="https://indiashippingnews.com/ports/kamarajar-port-expansion-strengthening-indias-container-infrastructure/" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
                                                 </div>
                                             </div>
 
@@ -386,19 +386,19 @@ $issueDate = "19 November 2026";
 
                                             <div class="newsletter-article-card">
                                                 <div class="newsletter-article-title">
-                                                    <a href="pulse/1795103120/global-best-practices.php">Navigating the Container Freight Rate Slide on Larger Indian Trades: How Agile Forwarders and NVOCCs Deploy Index-Linked Hedging and Sea-Air Multimodal Routing</a>
+                                                    <a href="pulse/1796102142/global-best-practices.php">Maersk and Adani Ports Flag Off Full Container Train from ICD Butibori (Nagpur) to JNPT: Scaling Inland Rail-Port Consolidation for Hinterland Resilience</a>
                                                 </div>
                                                 <div class="newsletter-tag-container">
-                                                    <span class="newsletter-tag">Freight Forwarding</span>
-                                                    <span class="newsletter-tag">Rate Hedging</span>
                                                     <span class="newsletter-tag">Multimodal Routing</span>
+                                                    <span class="newsletter-tag">Rail Freight</span>
+                                                    <span class="newsletter-tag">ICD Consolidation</span>
                                                 </div>
                                                 <p class="newsletter-article-text">
-                                                    <strong>Operational Strategy:</strong> Facing downward spot rate corrections on outbound trades to Europe and the US East Coast coupled with carrier capacity manipulation, Tier-1 forwarders are abandoning fixed-rate traps. By structuring 60-day index-linked contracts and routing high-value cargo through sea-air multimodal bridges via Dubai and Muscat, forwarders cut transit times by 65% while capping freight risk.
+                                                    <strong>Operational Strategy:</strong> A.P. Moller–Maersk and Adani Ports (APSEZ) dispatched a full container train from ICD Butibori near Nagpur directly to JNPT, showcasing how inland dry-port rail consolidation bypasses highway congestion and port-gate queuing. With JNPA handling 1.15 million TEUs by rail across 6,531 rakes in FY 2025–26, collaborative rail-port links are defining hinterland resilience.
                                                 </p>
                                                 <div class="newsletter-article-footer">
-                                                    <a href="pulse/1795103120/global-best-practices.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
-                                                    <a href="https://www.maritimegateway.com/container-freight-rate-slide-on-larger-indian-trades/" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
+                                                    <a href="pulse/1796102142/global-best-practices.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
+                                                    <a href="https://www.maritimegateway.com/maersk-and-adani-ports-dispatch-full-container-train-from-butibori-to-jnpt/" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
                                                 </div>
                                             </div>
 
@@ -409,19 +409,19 @@ $issueDate = "19 November 2026";
 
                                             <div class="newsletter-article-card">
                                                 <div class="newsletter-article-title">
-                                                    <a href="pulse/1795103120/talent-bench.php">Logistics Skill Council Recognises FFFAI as Strategic Training Partner: Closing the Port-to-Hinterland Skills Mismatch by Certifying the Next-Gen Digital Logistics Workforce</a>
+                                                    <a href="pulse/1796102142/talent-bench.php">Logistics Leaders Call for Coordinated Workforce Investment, Line-Management Capability, and Broader Career Pathways to Solve the Sector’s Skills Challenge</a>
                                                 </div>
                                                 <div class="newsletter-tag-container">
                                                     <span class="newsletter-tag">Logistics Talent</span>
-                                                    <span class="newsletter-tag">FFFAI & LSSC</span>
+                                                    <span class="newsletter-tag">Workforce Upskilling</span>
                                                     <span class="newsletter-tag">Hybrid Operator</span>
                                                 </div>
                                                 <p class="newsletter-article-text">
-                                                    <strong>Workforce Trend:</strong> The Logistics Sector Skill Council has officially partnered with FFFAI to institutionalize formal NSQF-aligned certifications for Customs House Agents and freight forwarders. Addressing critical skills mismatches around ULIP 2.0, e-DO, and faceless customs, the initiative trains "Hybrid Logistics Technicians" to power India's burgeoning multimodal corridors.
+                                                    <strong>Workforce Trend:</strong> At Logistics UK’s “Learning to Lead” roundtable during Get the Nation Learning Week, employers, educators, and policymakers urged dismantling inflexible hiring practices in favor of aptitude-based entry, strong line-management mentoring, and lifelong upskilling pathways—essential levers for cultivating multi-skilled “Hybrid Operators” across digitized multimodal supply chains.
                                                 </p>
                                                 <div class="newsletter-article-footer">
-                                                    <a href="pulse/1795103120/talent-bench.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
-                                                    <a href="https://www.maritimegateway.com/logistics-skill-council-recognises-fffai-as-training-partner/" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
+                                                    <a href="pulse/1796102142/talent-bench.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
+                                                    <a href="https://logistics.org.uk/blog/logistics-uk-logistics-leaders-call-for-greater-investment-in-workforce-development-to-tackle-future-skills-challenge/" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
                                                 </div>
                                             </div>
 
@@ -433,16 +433,16 @@ $issueDate = "19 November 2026";
                                                     <tr>
                                                         <td align="center">
                                                             <!-- Feedback Reaction Buttons -->
-                                                            <a href="contact.php?feedback=insightful&issue=49" class="newsletter-feedback-btn" target="_blank">
+                                                            <a href="contact.php?feedback=insightful&issue=50" class="newsletter-feedback-btn" target="_blank">
                                                                 🤩 Insightful
                                                             </a>
-                                                            <a href="contact.php?feedback=good&issue=49" class="newsletter-feedback-btn" target="_blank">
+                                                            <a href="contact.php?feedback=good&issue=50" class="newsletter-feedback-btn" target="_blank">
                                                                 👍 Good
                                                             </a>
-                                                            <a href="contact.php?feedback=okay&issue=49" class="newsletter-feedback-btn" target="_blank">
+                                                            <a href="contact.php?feedback=okay&issue=50" class="newsletter-feedback-btn" target="_blank">
                                                                 😐 Average
                                                             </a>
-                                                            <a href="contact.php?feedback=needs-work&issue=49" class="newsletter-feedback-btn" target="_blank">
+                                                            <a href="contact.php?feedback=needs-work&issue=50" class="newsletter-feedback-btn" target="_blank">
                                                                 👎 Needs Work
                                                             </a>
                                                         </td>
@@ -512,7 +512,7 @@ $issueDate = "19 November 2026";
                                     <tr>
                                         <td class="newsletter-footer">
                                             <p style="margin: 0 0 8px 0; font-weight: 600; color: #e2e8f0;">Tirwin Management Services (P) Ltd.</p>
-                                            <p style="margin: 0 0 12px 0;">Logistics & Supply Chain Intelligence Advisory</p>
+                                            <p style="margin: 0 0 12px 0;">Logistics &amp; Supply Chain Intelligence Advisory</p>
                                             <div class="newsletter-footer-divider"></div>
                                             <p style="margin: 8px 0;">
                                                 &copy; 2026 Tirwin Management Services (P) Ltd. All rights reserved.
