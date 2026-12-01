@@ -1,0 +1,1558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tirwin Pulse — Dec 1, 2026 | WhatsApp, LinkedIn &amp; Instagram Carousel Kit</title>
+<style>
+  :root {
+    --navy-950: #001429;
+    --navy-900: #001f3f;
+    --navy-800: #003366;
+    --blue-600: #0055a5;
+    --blue-500: #0066cc;
+    --sky-300: #79c0ff;
+    --bg: #f1f5f9;
+    --surface: #ffffff;
+    --border: #e2e8f0;
+    --text-900: #0f172a;
+    --text-700: #334155;
+    --text-500: #64748b;
+    --wa-green: #075e54;
+    --wa-accent: #25d366;
+    --wa-bg: #efeae2;
+    --li-blue: #0a66c2;
+    --ig-grad: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+    --shadow-md: 0 10px 30px rgba(15, 23, 42, 0.10);
+    --shadow-lg: 0 18px 40px rgba(0, 31, 63, 0.18);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text-900);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Top Hero Header */
+  .topbar {
+    background: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-900) 50%, var(--navy-800) 100%);
+    color: #fff;
+    padding: 36px 24px 28px;
+    border-bottom: 4px solid var(--blue-500);
+    text-align: center;
+  }
+  .topbar-badge {
+    display: inline-block;
+    background: rgba(121, 192, 255, 0.16);
+    border: 1px solid rgba(121, 192, 255, 0.35);
+    color: var(--sky-300);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    padding: 5px 14px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+  }
+  .topbar h1 {
+    font-size: clamp(24px, 3.6vw, 36px);
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    margin-bottom: 6px;
+  }
+  .topbar p.sub {
+    color: #cbd5e1;
+    font-size: 14px;
+    max-width: 720px;
+    margin: 0 auto 20px;
+  }
+
+  /* Sticky Channel Filter Nav */
+  .channel-nav {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .tab-btn {
+    border: 1px solid var(--border);
+    background: #fff;
+    color: var(--text-700);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 9px 18px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+  }
+  .tab-btn:hover { border-color: var(--blue-600); color: var(--blue-600); }
+  .tab-btn.active { background: var(--navy-900); color: #fff; border-color: var(--navy-900); box-shadow: 0 4px 12px rgba(0, 31, 63, 0.22); }
+  .tab-btn.wa.active { background: var(--wa-green); border-color: var(--wa-green); }
+  .tab-btn.li.active { background: var(--li-blue); border-color: var(--li-blue); }
+  .tab-btn.ig.active { background: #cc2366; border-color: #cc2366; }
+
+  .page-wrap {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+  }
+
+  .channel-section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 42px;
+    overflow: hidden;
+  }
+  .channel-section.hidden { display: none; }
+
+  .section-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 20px 26px;
+    border-bottom: 1px solid var(--border);
+    background: #f8fafc;
+  }
+  .section-bar-left { display: flex; align-items: center; gap: 14px; }
+  .platform-pill {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    color: #fff;
+    font-weight: 800;
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+  .pill-wa { background: var(--wa-green); }
+  .pill-li { background: var(--li-blue); }
+  .pill-ig { background: var(--ig-grad); }
+  .section-bar h2 { font-size: 20px; font-weight: 800; color: var(--text-900); }
+  .section-bar p { font-size: 13px; color: var(--text-500); margin-top: 2px; }
+
+  .section-body { padding: 26px; }
+
+  /* Carousel Controls & Track */
+  .carousel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .carousel-label {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.9px;
+    color: var(--navy-800);
+  }
+  .carousel-controls { display: flex; align-items: center; gap: 8px; }
+  .scroll-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    color: var(--navy-900);
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    transition: all 0.18s ease;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  }
+  .scroll-btn:hover { background: var(--navy-900); color: #fff; border-color: var(--navy-900); }
+  .swipe-hint { font-size: 12px; color: var(--text-500); margin-right: 4px; }
+
+  .h-track {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding: 8px 4px 18px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .h-track::-webkit-scrollbar { height: 8px; }
+  .h-track::-webkit-scrollbar-track { background: #e2e8f0; border-radius: 999px; }
+  .h-track::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 999px; }
+  .h-track::-webkit-scrollbar-thumb:hover { background: #64748b; }
+
+  /* Copy Buttons & Caption Boxes */
+  .copy-btn {
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    color: var(--navy-900);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 7px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.18s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .copy-btn:hover { background: var(--navy-900); color: #fff; border-color: var(--navy-900); }
+  .copy-box {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-top: 22px;
+  }
+  .copy-box-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+  }
+  .copy-box-head h3 { font-size: 14px; font-weight: 800; color: var(--navy-900); }
+  .copy-pre {
+    white-space: pre-wrap;
+    font-family: inherit;
+    font-size: 13.5px;
+    color: var(--text-700);
+    line-height: 1.62;
+  }
+
+  /* =========================================================
+     1. WHATSAPP HORIZONTAL CAROUSEL STYLING
+     ========================================================= */
+  .wa-canvas {
+    background: var(--wa-bg);
+    background-image: radial-gradient(rgba(7, 94, 84, 0.06) 1px, transparent 1px);
+    background-size: 18px 18px;
+    border: 1px solid #d9d2c5;
+    border-radius: 16px;
+    padding: 22px;
+  }
+  .wa-intro-bubble {
+    max-width: 520px;
+    background: #ffffff;
+    border-radius: 0 14px 14px 14px;
+    padding: 14px 16px 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.10);
+    margin-bottom: 18px;
+    position: relative;
+  }
+  .wa-sender {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--wa-green);
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .wa-verified {
+    display: inline-block;
+    background: var(--wa-accent);
+    color: #fff;
+    font-size: 9px;
+    width: 15px;
+    height: 15px;
+    line-height: 15px;
+    text-align: center;
+    border-radius: 50%;
+  }
+  .wa-intro-text { font-size: 14px; color: #111b21; line-height: 1.5; }
+  .wa-time { text-align: right; font-size: 11px; color: #667781; margin-top: 6px; }
+
+  .wa-card {
+    flex: 0 0 320px;
+    scroll-snap-align: start;
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+  }
+  .wa-card-media {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1.91 / 1;
+    overflow: hidden;
+    background: var(--navy-900);
+  }
+  .wa-card-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s ease;
+  }
+  .wa-card:hover .wa-card-media img { transform: scale(1.04); }
+  .wa-media-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0, 20, 41, 0.15) 0%, rgba(0, 20, 41, 0.82) 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px 12px;
+  }
+  .wa-pill {
+    align-self: flex-start;
+    background: rgba(0, 31, 63, 0.88);
+    border: 1px solid rgba(121, 192, 255, 0.45);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    padding: 3px 8px;
+    border-radius: 6px;
+  }
+  .wa-overlay-caption {
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+  }
+  .wa-card-body {
+    padding: 14px 15px 12px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  .wa-card-title {
+    font-size: 15px;
+    font-weight: 800;
+    color: #111b21;
+    margin-bottom: 6px;
+    line-height: 1.3;
+  }
+  .wa-card-desc {
+    font-size: 13px;
+    color: #3b4a54;
+    line-height: 1.48;
+    margin-bottom: 10px;
+    flex: 1;
+  }
+  .wa-card-meta {
+    font-size: 11px;
+    color: #8696a0;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2px;
+  }
+  .wa-card-cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border-top: 1px solid #e9edef;
+    padding: 12px 14px;
+    text-decoration: none;
+    color: #027eb5;
+    font-size: 13.5px;
+    font-weight: 700;
+    background: #fcfdfd;
+    transition: background 0.18s ease;
+  }
+  .wa-card-cta:hover { background: #eef6fa; color: #0055a5; }
+
+  /* =========================================================
+     2. LINKEDIN 4:5 DOCUMENT CAROUSEL SLIDES (1080x1350 Ratio)
+     ========================================================= */
+  .li-slide {
+    flex: 0 0 340px;
+    aspect-ratio: 4 / 5;
+    scroll-snap-align: start;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+  }
+  .li-slide.cover, .li-slide.outro {
+    background: linear-gradient(155deg, #001429 0%, #002b57 55%, #004b93 100%);
+    color: #fff;
+    padding: 28px 24px;
+    justify-content: space-between;
+  }
+  .li-slide.cover::after, .li-slide.outro::after {
+    content: "";
+    position: absolute;
+    width: 240px;
+    height: 240px;
+    right: -80px;
+    bottom: -80px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(121, 192, 255, 0.22) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .li-brand-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--sky-300);
+  }
+  .li-cover-main h3 {
+    font-size: 32px;
+    font-weight: 900;
+    letter-spacing: 0.5px;
+    line-height: 1.1;
+    margin-bottom: 10px;
+  }
+  .li-cover-sub {
+    font-size: 13px;
+    letter-spacing: 2.2px;
+    text-transform: uppercase;
+    color: #bfdbfe;
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+  .li-date-pill {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+  }
+  .li-cover-foot {
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+    padding-top: 14px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #e0f2fe;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .li-slide-hero {
+    position: relative;
+    height: 152px;
+    width: 100%;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: var(--navy-900);
+  }
+  .li-slide-hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .li-slide-hero-grad {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0, 20, 41, 0.25) 0%, rgba(0, 20, 41, 0.85) 100%);
+    padding: 12px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .li-cat-tag {
+    align-self: flex-start;
+    background: var(--li-blue);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 6px;
+  }
+  .li-slide-num {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: rgba(0, 0, 0, 0.55);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 999px;
+  }
+  .li-hero-kpi {
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+  }
+  .li-slide-content {
+    padding: 16px 18px 14px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .li-slide-title {
+    font-size: 15.5px;
+    font-weight: 800;
+    color: var(--navy-900);
+    line-height: 1.28;
+    margin-bottom: 10px;
+  }
+  .li-bullets {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 10px;
+  }
+  .li-bullets li {
+    font-size: 12.2px;
+    color: var(--text-700);
+    line-height: 1.42;
+    padding-left: 14px;
+    position: relative;
+  }
+  .li-bullets li::before {
+    content: "▪";
+    color: var(--li-blue);
+    position: absolute;
+    left: 0;
+    font-weight: 900;
+  }
+  .li-slide-footer {
+    border-top: 1px solid var(--border);
+    padding-top: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 11px;
+  }
+  .li-slide-footer a {
+    color: var(--li-blue);
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .li-slide-footer a:hover { text-decoration: underline; }
+  .li-outro-cta {
+    display: inline-block;
+    background: #ffffff;
+    color: var(--navy-900);
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 13.5px;
+    padding: 12px 18px;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 14px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+  }
+  .li-outro-cta:hover { background: #e0f2fe; }
+
+  /* =========================================================
+     3. INSTAGRAM 4:5 CAROUSEL & 9:16 STORY CARDS
+     ========================================================= */
+  .ig-slide {
+    flex: 0 0 320px;
+    aspect-ratio: 4 / 5;
+    scroll-snap-align: start;
+    border-radius: 18px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: var(--shadow-lg);
+    background: var(--navy-950);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+  }
+  .ig-slide img.bg-photo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.62) saturate(1.1);
+    transition: transform 0.4s ease;
+  }
+  .ig-slide:hover img.bg-photo { transform: scale(1.05); }
+  .ig-scrim {
+    position: relative;
+    z-index: 2;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+    background: linear-gradient(180deg, rgba(0, 20, 41, 0.72) 0%, rgba(0, 20, 41, 0.25) 38%, rgba(0, 20, 41, 0.94) 100%);
+  }
+  .ig-cover-bg {
+    background: radial-gradient(circle at top right, #0066cc 0%, #001f3f 55%, #000d1a 100%);
+  }
+  .ig-top-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .ig-badge {
+    background: rgba(255, 255, 255, 0.16);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.30);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 5px 10px;
+    border-radius: 999px;
+  }
+  .ig-count {
+    font-size: 11px;
+    font-weight: 700;
+    background: rgba(0, 0, 0, 0.45);
+    padding: 4px 9px;
+    border-radius: 999px;
+  }
+  .ig-bottom h3 {
+    font-size: 20px;
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 10px;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+  }
+  .ig-bottom p {
+    font-size: 13px;
+    color: #e2e8f0;
+    line-height: 1.48;
+    margin-bottom: 14px;
+  }
+  .ig-watermark {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--sky-300);
+    text-decoration: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.22);
+    padding-top: 10px;
+    width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .ig-watermark:hover { color: #fff; }
+
+  /* 9:16 Story Cards */
+  .ig-story {
+    flex: 0 0 250px;
+    aspect-ratio: 9 / 16;
+    scroll-snap-align: start;
+    border-radius: 22px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: var(--shadow-lg);
+    background: var(--navy-950);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+  }
+  .ig-story img.bg-photo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.55);
+  }
+  .ig-story-inner {
+    position: relative;
+    z-index: 2;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 14px 16px 22px;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.65) 0%, rgba(0, 20, 41, 0.25) 45%, rgba(0, 20, 41, 0.92) 100%);
+  }
+  .story-bars {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 4px;
+    margin-bottom: 10px;
+  }
+  .story-bars span { height: 3px; border-radius: 2px; background: rgba(255, 255, 255, 0.35); }
+  .story-bars span.done { background: #ffffff; }
+  .story-handle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11.5px;
+    font-weight: 700;
+  }
+  .story-avatar {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--ig-grad);
+    display: grid;
+    place-items: center;
+    font-size: 11px;
+    font-weight: 900;
+  }
+  .story-copy {
+    margin-top: auto;
+    margin-bottom: 18px;
+  }
+  .story-kicker {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--sky-300);
+    margin-bottom: 6px;
+  }
+  .story-copy h4 {
+    font-size: 17px;
+    font-weight: 900;
+    line-height: 1.22;
+    margin-bottom: 8px;
+  }
+  .story-copy p {
+    font-size: 12.2px;
+    color: #e2e8f0;
+    line-height: 1.45;
+  }
+  .story-sticker {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: #ffffff;
+    color: #003366;
+    text-decoration: none;
+    font-size: 12.5px;
+    font-weight: 800;
+    padding: 10px 14px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    transition: transform 0.18s ease;
+  }
+  .story-sticker:hover { transform: translateY(-2px); background: #e0f2fe; }
+
+  .sub-divider {
+    height: 1px;
+    background: var(--border);
+    margin: 28px 0 24px;
+  }
+
+  /* Toast notification */
+  .toast {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    background: var(--navy-900);
+    color: #fff;
+    padding: 11px 18px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.22);
+    opacity: 0;
+    transform: translateY(12px);
+    pointer-events: none;
+    transition: all 0.25s ease;
+    z-index: 100;
+  }
+  .toast.show { opacity: 1; transform: translateY(0); }
+
+  footer.kit-footer {
+    text-align: center;
+    color: var(--text-500);
+    font-size: 12.5px;
+    padding: 10px 20px 36px;
+  }
+  footer.kit-footer a { color: var(--blue-600); text-decoration: none; font-weight: 600; }
+
+  @media (max-width: 640px) {
+    .section-body { padding: 16px; }
+    .wa-canvas { padding: 14px; }
+    .wa-card { flex: 0 0 285px; }
+    .li-slide { flex: 0 0 295px; }
+    .ig-slide { flex: 0 0 285px; }
+  }
+</style>
+</head>
+<body>
+
+  <!-- HERO HEADER -->
+  <header class="topbar">
+    <span class="topbar-badge">Tirwin Intelligence Brief • Issue #50 • December 1, 2026</span>
+    <h1>TIRWIN PULSE — SOCIAL CAROUSEL KIT</h1>
+    <p class="sub">Interactive Horizontal Scroll Previews &amp; Ready-to-Publish Copy for <strong>WhatsApp</strong>, <strong>LinkedIn</strong>, and <strong>Instagram</strong> — aligned with <code>01-Dec-2026-tirwin-pulse-latest.html</code> (Epoch <code>1796102142</code>).</p>
+  </header>
+
+  <!-- STICKY CHANNEL TABS -->
+  <nav class="channel-nav" aria-label="Channel switcher">
+    <button class="tab-btn active" data-filter="all">All Channels (3)</button>
+    <button class="tab-btn wa" data-filter="whatsapp">WhatsApp Carousel (5 Cards)</button>
+    <button class="tab-btn li" data-filter="linkedin">LinkedIn Carousel (7 Slides)</button>
+    <button class="tab-btn ig" data-filter="instagram">Instagram Carousel &amp; Stories</button>
+  </nav>
+
+  <main class="page-wrap">
+
+    <!-- ==========================================================
+         SECTION 1: WHATSAPP MARKETING HORIZONTAL CAROUSEL
+         ========================================================== -->
+    <section class="channel-section" data-channel="whatsapp" id="whatsapp">
+      <div class="section-bar">
+        <div class="section-bar-left">
+          <div class="platform-pill pill-wa">WA</div>
+          <div>
+            <h2>WhatsApp Marketing Broadcast — Horizontal Scrollable Carousel</h2>
+            <p>5 Landscape (1.91:1) Image + Text Category Cards with Direct Deep-Link CTA Buttons</p>
+          </div>
+        </div>
+        <button class="copy-btn" onclick="copyText('wa-copy-source', 'WhatsApp broadcast text copied!')">📋 Copy Broadcast Text</button>
+      </div>
+
+      <div class="section-body">
+        <div class="wa-canvas">
+          <!-- Intro Message Bubble -->
+          <div class="wa-intro-bubble">
+            <div class="wa-sender">Tirwin Management Services <span class="wa-verified">✓</span></div>
+            <div class="wa-intro-text">
+              <strong>TIRWIN LOGISTICS INTELLIGENCE BRIEF | Dec 1, 2026</strong> 🚢📦<br>
+              From $7,500 India–Gulf freight rates and 30-second AI spot quoting to Ennore’s ₹4,288 Cr port terminal and Maersk–Adani rail consolidation—here are the 5 supply chain shifts you cannot miss.<br>
+              <em>Swipe across categories to explore full intelligence briefs 👉</em>
+            </div>
+            <div class="wa-time">10:45 AM ✓✓</div>
+          </div>
+
+          <div class="carousel-header">
+            <span class="carousel-label">Horizontal Category Cards (1–5)</span>
+            <div class="carousel-controls">
+              <span class="swipe-hint">Scroll horizontally</span>
+              <button class="scroll-btn" onclick="scrollTrack('wa-track', -340)" aria-label="Scroll WhatsApp cards left">‹</button>
+              <button class="scroll-btn" onclick="scrollTrack('wa-track', 340)" aria-label="Scroll WhatsApp cards right">›</button>
+            </div>
+          </div>
+
+          <!-- Horizontal Scroll Track -->
+          <div class="h-track" id="wa-track">
+
+            <!-- WA Card 1 -->
+            <article class="wa-card">
+              <div class="wa-card-media">
+                <img src="../images/blog-images/macro-radar.png" onerror="this.src='https://tirwin.in/images/blog-images/macro-radar.png'" alt="Global Macro-Radar">
+                <div class="wa-media-overlay">
+                  <span class="wa-pill">1 • Global Macro-Radar</span>
+                  <span class="wa-overlay-caption">$7,500/FEU + $1,200 Box Returns</span>
+                </div>
+              </div>
+              <div class="wa-card-body">
+                <h3 class="wa-card-title">India–Gulf Freight &amp; $1,200 Box Return Squeeze</h3>
+                <p class="wa-card-desc">Maersk &amp; Hapag-Lloyd curbs pushed JNPA–Gulf spot rates to $6,500–$7,500/FEU. Empty box returns up to $1,200 at Sajaa squeeze West Coast exporters.</p>
+                <div class="wa-card-meta"><span>Card 1 of 5</span><span>10:45 AM</span></div>
+              </div>
+              <a class="wa-card-cta" href="https://tirwin.in/pulse/1796102142/global-macro-radar.php" target="_blank" rel="noopener noreferrer">↗ Read Category Brief</a>
+            </article>
+
+            <!-- WA Card 2 -->
+            <article class="wa-card">
+              <div class="wa-card-media">
+                <img src="../images/blog-images/tech-lab.png" onerror="this.src='https://tirwin.in/images/blog-images/tech-lab.png'" alt="The Tech Lab">
+                <div class="wa-media-overlay">
+                  <span class="wa-pill">2 • The Tech Lab</span>
+                  <span class="wa-overlay-caption">90% of Spot RFQs Quoted in &lt;30s</span>
+                </div>
+              </div>
+              <div class="wa-card-body">
+                <h3 class="wa-card-title">Descartes Spot Cuts Freight Quoting to 30 Seconds</h3>
+                <p class="wa-card-desc">Descartes Spot™ uses live carrier APIs to return 90% of spot RFQs in under 30 seconds. Built-in margin guardrails protect forwarder yields.</p>
+                <div class="wa-card-meta"><span>Card 2 of 5</span><span>10:45 AM</span></div>
+              </div>
+              <a class="wa-card-cta" href="https://tirwin.in/pulse/1796102142/tech-lab.php" target="_blank" rel="noopener noreferrer">↗ Read Category Brief</a>
+            </article>
+
+            <!-- WA Card 3 -->
+            <article class="wa-card">
+              <div class="wa-card-media">
+                <img src="../images/blog-images/government-policy.png" onerror="this.src='https://tirwin.in/images/blog-images/government-policy.png'" alt="Government & Policy">
+                <div class="wa-media-overlay">
+                  <span class="wa-pill">3 • Government &amp; Policy</span>
+                  <span class="wa-overlay-caption">+2M TEUs at Kamarajar Port</span>
+                </div>
+              </div>
+              <div class="wa-card-body">
+                <h3 class="wa-card-title">₹4,288 Cr Kamarajar Port Terminal Adds 2M TEUs</h3>
+                <p class="wa-card-desc">GoI cleared a PPP second container terminal at Ennore plus ₹450 Cr dredging. It boosts South India capacity as national traffic nears 40M TEUs.</p>
+                <div class="wa-card-meta"><span>Card 3 of 5</span><span>10:45 AM</span></div>
+              </div>
+              <a class="wa-card-cta" href="https://tirwin.in/pulse/1796102142/government-policy.php" target="_blank" rel="noopener noreferrer">↗ Read Category Brief</a>
+            </article>
+
+            <!-- WA Card 4 -->
+            <article class="wa-card">
+              <div class="wa-card-media">
+                <img src="../images/blog-images/best-practices.png" onerror="this.src='https://tirwin.in/images/blog-images/best-practices.png'" alt="Global Best Practices">
+                <div class="wa-media-overlay">
+                  <span class="wa-pill">4 • Global Best Practices</span>
+                  <span class="wa-overlay-caption">ICD Butibori → JNPT Rail Link</span>
+                </div>
+              </div>
+              <div class="wa-card-body">
+                <h3 class="wa-card-title">Maersk &amp; Adani Flag Off Butibori–JNPT Rail Rake</h3>
+                <p class="wa-card-desc">Maersk and APSEZ dispatched a full container train from Nagpur’s ICD Butibori to JNPT. Rail consolidation bypasses highway delays and cuts dwell.</p>
+                <div class="wa-card-meta"><span>Card 4 of 5</span><span>10:45 AM</span></div>
+              </div>
+              <a class="wa-card-cta" href="https://tirwin.in/pulse/1796102142/global-best-practices.php" target="_blank" rel="noopener noreferrer">↗ Read Category Brief</a>
+            </article>
+
+            <!-- WA Card 5 -->
+            <article class="wa-card">
+              <div class="wa-card-media">
+                <img src="../images/blog-images/talent-bench.png" onerror="this.src='https://tirwin.in/images/blog-images/talent-bench.png'" alt="The Talent Bench">
+                <div class="wa-media-overlay">
+                  <span class="wa-pill">5 • The Talent Bench</span>
+                  <span class="wa-overlay-caption">Building Hybrid Operators</span>
+                </div>
+              </div>
+              <div class="wa-card-body">
+                <h3 class="wa-card-title">Closing the Logistics Skills Gap via Mentoring</h3>
+                <p class="wa-card-desc">Logistics UK leaders urged aptitude-based hiring and frontline mentoring. Lifelong upskilling is vital to build tech-ready “Hybrid Operators.”</p>
+                <div class="wa-card-meta"><span>Card 5 of 5</span><span>10:45 AM</span></div>
+              </div>
+              <a class="wa-card-cta" href="https://tirwin.in/pulse/1796102142/talent-bench.php" target="_blank" rel="noopener noreferrer">↗ Read Category Brief</a>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- Hidden/Visible Copy Block for WhatsApp -->
+        <div class="copy-box">
+          <div class="copy-box-head">
+            <h3>Ready-to-Paste WhatsApp Broadcast Copy</h3>
+            <button class="copy-btn" onclick="copyText('wa-copy-source', 'WhatsApp copy copied!')">Copy</button>
+          </div>
+          <pre class="copy-pre" id="wa-copy-source">*TIRWIN LOGISTICS INTELLIGENCE BRIEF | Dec 1, 2026* 🚢📦
+From $7,500 India–Gulf freight rates and 30-second AI spot quoting to Ennore's ₹4,288 Cr port terminal and Maersk–Adani rail consolidation—here are the 5 supply chain shifts you cannot miss.
+Swipe across categories to explore full intelligence briefs 👉
+
+1️⃣ *Global Macro-Radar — India–Gulf Freight &amp; $1,200 Box Return Squeeze*
+Maersk &amp; Hapag-Lloyd curbs pushed JNPA–Gulf spot rates to $6,500–$7,500/FEU. Empty box returns up to $1,200 at Sajaa squeeze West Coast exporters.
+🔗 https://tirwin.in/pulse/1796102142/global-macro-radar.php
+
+2️⃣ *The Tech Lab — Descartes Spot Cuts Freight Quoting to 30 Seconds*
+Descartes Spot™ uses live carrier APIs to return 90% of spot RFQs in under 30 seconds. Built-in margin guardrails protect forwarder yields.
+🔗 https://tirwin.in/pulse/1796102142/tech-lab.php
+
+3️⃣ *Government &amp; Policy — ₹4,288 Cr Kamarajar Port Terminal Adds 2M TEUs*
+GoI cleared a PPP second container terminal at Ennore plus ₹450 Cr dredging. It boosts South India capacity as national traffic nears 40M TEUs.
+🔗 https://tirwin.in/pulse/1796102142/government-policy.php
+
+4️⃣ *Global Best Practices — Maersk &amp; Adani Flag Off Butibori–JNPT Rail Rake*
+Maersk and APSEZ dispatched a full container train from Nagpur's ICD Butibori to JNPT. Rail consolidation bypasses highway delays and cuts dwell.
+🔗 https://tirwin.in/pulse/1796102142/global-best-practices.php
+
+5️⃣ *The Talent Bench — Closing the Logistics Skills Gap via Mentoring*
+Logistics UK leaders urged aptitude-based hiring and frontline mentoring. Lifelong upskilling is vital to build tech-ready "Hybrid Operators."
+🔗 https://tirwin.in/pulse/1796102142/talent-bench.php</pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         SECTION 2: LINKEDIN HORIZONTAL DOCUMENT CAROUSEL (7 SLIDES)
+         ========================================================== -->
+    <section class="channel-section" data-channel="linkedin" id="linkedin">
+      <div class="section-bar">
+        <div class="section-bar-left">
+          <div class="platform-pill pill-li">in</div>
+          <div>
+            <h2>LinkedIn Post + Horizontal Swipeable Document Carousel</h2>
+            <p>7 Portrait Slides (4:5 / 1080×1350px PDF Format) + Executive Feed Caption &amp; Verified Sources</p>
+          </div>
+        </div>
+        <button class="copy-btn" onclick="copyText('li-copy-source', 'LinkedIn caption copied!')">📋 Copy LinkedIn Caption</button>
+      </div>
+
+      <div class="section-body">
+        <div class="carousel-header">
+          <span class="carousel-label">LinkedIn Document Carousel (7 Slides)</span>
+          <div class="carousel-controls">
+            <span class="swipe-hint">Scroll slides</span>
+            <button class="scroll-btn" onclick="scrollTrack('li-track', -360)" aria-label="Scroll LinkedIn slides left">‹</button>
+            <button class="scroll-btn" onclick="scrollTrack('li-track', 360)" aria-label="Scroll LinkedIn slides right">›</button>
+          </div>
+        </div>
+
+        <div class="h-track" id="li-track">
+
+          <!-- LI Slide 1: Cover -->
+          <article class="li-slide cover">
+            <div class="li-brand-row">
+              <span>TIRWIN MANAGEMENT SERVICES</span>
+              <span>1 / 7</span>
+            </div>
+            <div class="li-cover-main">
+              <div class="li-cover-sub">Trade • Policy • Tech • Talent</div>
+              <h3>TIRWIN PULSE</h3>
+              <p style="font-size:14px; color:#cbd5e1; margin-bottom:18px;">Bi-Weekly Logistics &amp; Supply Chain Intelligence Brief</p>
+              <span class="li-date-pill">📅 December 1, 2026 • Issue #50</span>
+            </div>
+            <div class="li-cover-foot">
+              <span>5 Supply Chain Shifts to Watch</span>
+              <span>Swipe →</span>
+            </div>
+          </article>
+
+          <!-- LI Slide 2: Global Macro-Radar -->
+          <article class="li-slide">
+            <div class="li-slide-hero">
+              <img src="../images/blog-images/macro-radar.png" onerror="this.src='https://tirwin.in/images/blog-images/macro-radar.png'" alt="Global Macro-Radar">
+              <div class="li-slide-hero-grad">
+                <span class="li-cat-tag">01 • Global Macro-Radar</span>
+                <span class="li-slide-num">2 / 7</span>
+                <span class="li-hero-kpi">JNPA–Gulf Spot: $6,500–$7,500/FEU</span>
+              </div>
+            </div>
+            <div class="li-slide-content">
+              <div>
+                <h3 class="li-slide-title">India–Gulf Shippers Hit by Booking Curbs &amp; $1,200 Empty Box Returns</h3>
+                <ul class="li-bullets">
+                  <li><strong>Capacity Squeeze:</strong> Maersk &amp; Hapag-Lloyd curbs tightened sailings from JNPA &amp; Mundra to Khor Fakkan, Fujairah, and Sohar.</li>
+                  <li><strong>Rate Surge:</strong> CMA CGM spot rates rose to ~$7,500/FEU (Khor Fakkan) and ~$6,500/FEU (Sohar)—nearly 2× end-September pricing.</li>
+                  <li><strong>Landside Shock:</strong> Up to $1,200/FEU empty return fees at Gulftainer’s Sajaa dry port add acute margin pressure.</li>
+                </ul>
+              </div>
+              <div class="li-slide-footer">
+                <a href="https://tirwin.in/pulse/1796102142/global-macro-radar.php" target="_blank" rel="noopener noreferrer">tirwin.in/pulse/1796102142/global-macro-radar.php</a>
+                <span>→</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- LI Slide 3: The Tech Lab -->
+          <article class="li-slide">
+            <div class="li-slide-hero">
+              <img src="../images/blog-images/tech-lab.png" onerror="this.src='https://tirwin.in/images/blog-images/tech-lab.png'" alt="The Tech Lab">
+              <div class="li-slide-hero-grad">
+                <span class="li-cat-tag">02 • The Tech Lab</span>
+                <span class="li-slide-num">3 / 7</span>
+                <span class="li-hero-kpi">90% of Spot RFQs Returned in &lt;30s</span>
+              </div>
+            </div>
+            <div class="li-slide-content">
+              <div>
+                <h3 class="li-slide-title">Descartes Spot™ Compresses Forwarder Quoting to Under 30 Seconds</h3>
+                <ul class="li-bullets">
+                  <li><strong>Speed-to-Quote:</strong> Cloud-based dynamic rating engine eliminates hours-long spreadsheet workflows for air &amp; ocean desks.</li>
+                  <li><strong>Live API Aggregation:</strong> Integrates real-time carrier rates, schedules, surcharges, and transit benchmarks on the GLN.</li>
+                  <li><strong>Margin Guardrails:</strong> Automated pricing rules prevent missed levies while lifting quote-to-book win rates.</li>
+                </ul>
+              </div>
+              <div class="li-slide-footer">
+                <a href="https://tirwin.in/pulse/1796102142/tech-lab.php" target="_blank" rel="noopener noreferrer">tirwin.in/pulse/1796102142/tech-lab.php</a>
+                <span>→</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- LI Slide 4: Government & Policy -->
+          <article class="li-slide">
+            <div class="li-slide-hero">
+              <img src="../images/blog-images/government-policy.png" onerror="this.src='https://tirwin.in/images/blog-images/government-policy.png'" alt="Government & Policy">
+              <div class="li-slide-hero-grad">
+                <span class="li-cat-tag">03 • Government &amp; Policy</span>
+                <span class="li-slide-num">4 / 7</span>
+                <span class="li-hero-kpi">₹4,288 Cr PPP • +2M TEUs Capacity</span>
+              </div>
+            </div>
+            <div class="li-slide-content">
+              <div>
+                <h3 class="li-slide-title">Second Container Terminal Cleared at Kamarajar Port (Ennore)</h3>
+                <ul class="li-bullets">
+                  <li><strong>PPP DBFOT Milestone:</strong> GoI approved ₹4,288.26 Cr terminal (+₹450 Cr KPL dredging) over a 40-year concession &amp; 48-month build.</li>
+                  <li><strong>Surging Volume:</strong> India’s container traffic hit 25.7M TEUs in FY26 (6.9% CAGR) and targets 40M TEUs by FY 2030.</li>
+                  <li><strong>South India Relief:</strong> Eases pressure on KPL Terminal 1 (~88% utilized) under Maritime India Vision 2030 &amp; PM GatiShakti.</li>
+                </ul>
+              </div>
+              <div class="li-slide-footer">
+                <a href="https://tirwin.in/pulse/1796102142/government-policy.php" target="_blank" rel="noopener noreferrer">tirwin.in/pulse/1796102142/government-policy.php</a>
+                <span>→</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- LI Slide 5: Global Best Practices -->
+          <article class="li-slide">
+            <div class="li-slide-hero">
+              <img src="../images/blog-images/best-practices.png" onerror="this.src='https://tirwin.in/images/blog-images/best-practices.png'" alt="Global Best Practices">
+              <div class="li-slide-hero-grad">
+                <span class="li-cat-tag">04 • Global Best Practices</span>
+                <span class="li-slide-num">5 / 7</span>
+                <span class="li-hero-kpi">JNPA Rail: 1.15M TEUs (+7% YoY)</span>
+              </div>
+            </div>
+            <div class="li-slide-content">
+              <div>
+                <h3 class="li-slide-title">Maersk &amp; Adani Ports Dispatch Full Container Train: ICD Butibori → JNPT</h3>
+                <ul class="li-bullets">
+                  <li><strong>Direct Rail Trunk:</strong> Full-rake dispatch connects Nagpur’s industrial hinterland directly to Mumbai’s premier container port.</li>
+                  <li><strong>Higher Box Density:</strong> JNPA moved 1.15M TEUs across 6,531 rakes in FY26 (~14% of its record 8.17M TEU total throughput).</li>
+                  <li><strong>Resilience Blueprint:</strong> Inland dry-port staging cuts highway friction, port-gate queuing, rollovers, and Scope 3 emissions.</li>
+                </ul>
+              </div>
+              <div class="li-slide-footer">
+                <a href="https://tirwin.in/pulse/1796102142/global-best-practices.php" target="_blank" rel="noopener noreferrer">tirwin.in/pulse/1796102142/global-best-practices.php</a>
+                <span>→</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- LI Slide 6: The Talent Bench -->
+          <article class="li-slide">
+            <div class="li-slide-hero">
+              <img src="../images/blog-images/talent-bench.png" onerror="this.src='https://tirwin.in/images/blog-images/talent-bench.png'" alt="The Talent Bench">
+              <div class="li-slide-hero-grad">
+                <span class="li-cat-tag">05 • The Talent Bench</span>
+                <span class="li-slide-num">6 / 7</span>
+                <span class="li-hero-kpi">Hybrid Operators &amp; Frontline Mentoring</span>
+              </div>
+            </div>
+            <div class="li-slide-content">
+              <div>
+                <h3 class="li-slide-title">Coordinated Workforce Investment &amp; Mentoring to Solve Skills Gaps</h3>
+                <ul class="li-bullets">
+                  <li><strong>Widen Entry:</strong> Logistics UK’s “Learning to Lead” roundtable urged retiring rigid hiring checklists to welcome youth &amp; career changers.</li>
+                  <li><strong>Line-Management Focus:</strong> Structured mentoring and visible progression paths directly curb attrition and lift floor productivity.</li>
+                  <li><strong>Hybrid Bench:</strong> Lifelong digital upskilling equips frontline teams for TMS, WES, and automated multimodal execution.</li>
+                </ul>
+              </div>
+              <div class="li-slide-footer">
+                <a href="https://tirwin.in/pulse/1796102142/talent-bench.php" target="_blank" rel="noopener noreferrer">tirwin.in/pulse/1796102142/talent-bench.php</a>
+                <span>→</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- LI Slide 7: CTA Outro -->
+          <article class="li-slide outro">
+            <div class="li-brand-row">
+              <span>TIRWIN PULSE • ISSUE #50</span>
+              <span>7 / 7</span>
+            </div>
+            <div>
+              <div class="li-cover-sub">FULL MASTER PORTAL</div>
+              <h3 style="font-size:24px; font-weight:900; line-height:1.2; margin-bottom:12px;">Read the Complete December 1, 2026 Intelligence Brief</h3>
+              <p style="font-size:13.5px; color:#cbd5e1; line-height:1.55;">Access all 5 executive analyses, verified primary sources, and actionable takeaways for Indian &amp; global supply chain leaders.</p>
+              <a class="li-outro-cta" href="https://tirwin.in/tirwin-pulse.php" target="_blank" rel="noopener noreferrer">Visit tirwin.in/tirwin-pulse.php →</a>
+            </div>
+            <div class="li-cover-foot">
+              <span>Tirwin Management Services (P) Ltd.</span>
+              <span>www.tirwin.in</span>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- LinkedIn Caption Box -->
+        <div class="copy-box">
+          <div class="copy-box-head">
+            <h3>Main LinkedIn Feed Caption + Verified Sources</h3>
+            <button class="copy-btn" onclick="copyText('li-copy-source', 'LinkedIn caption copied!')">Copy</button>
+          </div>
+          <pre class="copy-pre" id="li-copy-source">🚢 TIRWIN PULSE | Logistics Intelligence Brief — December 1, 2026
+Trade • Policy • Tech • Talent
+
+As global supply chains close out 2026, Indian exporters, freight forwarders, and 3PL leaders face sharp India–Gulf freight inflation, sub-30-second digital quoting benchmarks, landmark southern port investments, and accelerating inland rail-port consolidation.
+
+Swipe through our 7-slide Executive Brief for the 5 signals shaping freight &amp; logistics this fortnight 👇
+
+🌍 1. GLOBAL MACRO-RADAR | India–Gulf Rate &amp; Box-Return Squeeze
+Mainline booking curbs by Maersk and Hapag-Lloyd have tightened vessel capacity from JNPA and Mundra to Khor Fakkan, Fujairah, and Sohar—driving CMA CGM spot rates to $6,500–$7,500/FEU. Compounding the hit, empty container return levies of up to $1,200/FEU at Gulftainer’s Sajaa dry port are squeezing West Coast exporters and NVOCCs.
+
+🤖 2. THE TECH LAB | Sub-30-Second Automated Spot Quoting
+Descartes Systems Group launched Descartes Spot™, a cloud-based API dynamic rating engine enabling freight forwarders to return 90% of spot RFQs within 30 seconds instead of hours or days—integrating live carrier rates, schedules, surcharges, and built-in margin guardrails on a single platform.
+
+🏛️ 3. GOVERNMENT &amp; POLICY | ₹4,288 Cr Second Container Terminal at Kamarajar Port
+The Government of India approved a ₹4,288.26 crore PPP (DBFOT) second container terminal at Tamil Nadu’s Kamarajar Port (Ennore), plus ₹450 crore for capital dredging, adding 2 million TEUs of annual capacity under Maritime India Vision 2030 as national container traffic hits 25.7M TEUs (targeting 40M TEUs by FY 2030).
+
+🚆 4. GLOBAL BEST PRACTICES | Inland Rail-Port Consolidation at Scale
+A.P. Moller–Maersk and Adani Ports (APSEZ) dispatched a full container train from ICD Butibori (Nagpur) directly to JNPT. With JNPA moving 1.15 million TEUs by rail across 6,531 rakes in FY 2025–26 (+7% YoY; ~14% of its 8.17M TEU total throughput), dry-port rail consolidation is fast becoming the resilience benchmark.
+
+👥 5. THE TALENT BENCH | Solving the Skills Crunch via Mentoring &amp; Broader Pathways
+At Logistics UK’s “Learning to Lead” roundtable, employers, educators, and policymakers urged dismantling rigid hiring checklists in favor of aptitude-based entry, strong line-management mentoring, and lifelong upskilling to cultivate tech-ready “Hybrid Operators.”
+
+📖 Explore the full master intelligence portal: https://tirwin.in/tirwin-pulse.php
+
+💬 Question for supply chain &amp; EXIM leaders: With regional spot rates and destination drop-off charges surging on India–Gulf lanes, how are you hedging short-cycle capacity and inland dwell risk heading into Q1 2027? Share your playbook in the comments.
+
+#Logistics #SupplyChain #PMGatiShakti #FreightForwarding #AIinLogistics #GlobalTrade #3PL #MaritimeIndia #MultimodalLogistics #TirwinPulse
+
+🔗 Verified Original Sources:
+• Global Macro-Radar (The Loadstar): https://theloadstar.com/more-pain-for-india-gulf-shippers-as-costly-box-returns-add-to-rising-rates/
+• The Tech Lab (Descartes): https://www.descartes.com/resources/news/new-descartes-spot-solution-helps-freight-forwarders-capture-more-shipment-opportunities
+• Government &amp; Policy (India Shipping News): https://indiashippingnews.com/ports/kamarajar-port-expansion-strengthening-indias-container-infrastructure/
+• Global Best Practices (Maritime Gateway): https://www.maritimegateway.com/maersk-and-adani-ports-dispatch-full-container-train-from-butibori-to-jnpt/
+• The Talent Bench (Logistics UK): https://logistics.org.uk/blog/logistics-uk-logistics-leaders-call-for-greater-investment-in-workforce-development-to-tackle-future-skills-challenge/</pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         SECTION 3: INSTAGRAM CAROUSEL (7 SLIDES) & STORIES (5 FRAMES)
+         ========================================================== -->
+    <section class="channel-section" data-channel="instagram" id="instagram">
+      <div class="section-bar">
+        <div class="section-bar-left">
+          <div class="platform-pill pill-ig">IG</div>
+          <div>
+            <h2>Instagram Post — Horizontal Swipeable Carousel &amp; Story Link Stickers</h2>
+            <p>7 Portrait Carousel Slides (1080×1350px) + 5 Vertical Story Frames (9:16) with Direct Link Stickers</p>
+          </div>
+        </div>
+        <button class="copy-btn" onclick="copyText('ig-copy-source', 'Instagram caption copied!')">📋 Copy IG Caption</button>
+      </div>
+
+      <div class="section-body">
+        <!-- IG 4:5 Carousel -->
+        <div class="carousel-header">
+          <span class="carousel-label">Instagram Carousel Slides (7 Portrait Cards)</span>
+          <div class="carousel-controls">
+            <span class="swipe-hint">Swipe cards</span>
+            <button class="scroll-btn" onclick="scrollTrack('ig-track', -340)" aria-label="Scroll Instagram slides left">‹</button>
+            <button class="scroll-btn" onclick="scrollTrack('ig-track', 340)" aria-label="Scroll Instagram slides right">›</button>
+          </div>
+        </div>
+
+        <div class="h-track" id="ig-track">
+
+          <!-- IG Slide 1: Cover -->
+          <article class="ig-slide ig-cover-bg">
+            <div class="ig-scrim" style="background:none;">
+              <div class="ig-top-meta">
+                <span class="ig-badge">TIRWIN PULSE • DEC 1, 2026</span>
+                <span class="ig-count">1/7</span>
+              </div>
+              <div class="ig-bottom">
+                <p style="font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#79c0ff; font-weight:700; margin-bottom:8px;">Trade • Policy • Tech • Talent</p>
+                <h3 style="font-size:26px;">5 SUPPLY CHAIN SHIFTS MOVING GLOBAL TRADE</h3>
+                <p>Freight spikes, 30-second AI quoting, ₹4,288 Cr port capacity, rail consolidation &amp; workforce upskilling.</p>
+                <div class="ig-watermark" style="color:#fff;">Swipe for 5 Supply Chain Shifts ➡️</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- IG Slide 2 -->
+          <article class="ig-slide">
+            <img class="bg-photo" src="../images/blog-images/macro-radar.png" onerror="this.src='https://tirwin.in/images/blog-images/macro-radar.png'" alt="Global Macro-Radar">
+            <div class="ig-scrim">
+              <div class="ig-top-meta">
+                <span class="ig-badge">01 • Global Macro-Radar</span>
+                <span class="ig-count">2/7</span>
+              </div>
+              <div class="ig-bottom">
+                <h3>India–Gulf Freight Hits $7,500/FEU + $1,200 Box Returns</h3>
+                <p>Mainline booking curbs tighten JNPA and Mundra sailings into UAE and Oman, while $1,200 empty return fees at Sajaa compound cost pain for Indian exporters.</p>
+                <a class="ig-watermark" href="https://tirwin.in/pulse/1796102142/global-macro-radar.php" target="_blank" rel="noopener noreferrer">tirwin.in/pulse/1796102142/global-macro-radar.php</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- IG Slide 3 -->
+          <article class="ig-slide">
+            <img class="bg-photo" src="../images/blog-images/tech-lab.png" onerror="this.src='https://tirwin.in/images/blog-images/tech-lab.png'" alt="The Tech Lab">
+            <div class="ig-scrim">
+              <div class="ig-top-meta">
+                <span class="ig-badge">02 • The Tech Lab</span>
+                <span class="ig-count">3/7</span>
+              </div>
+              <div class="ig-bottom">
+                <h3>AI &amp; APIs Slash Freight Spot Quoting to 30 Seconds</h3>
+                <p>Descartes Spot™ pulls live carrier rates, schedules, and surcharges so forwarders return 90% of customer RFQs within 30 seconds while protecting commercial margins.</p>
+                <a class="ig-watermark" href="https://tirwin.in/pulse/1796102142/tech-lab.php" target="_blank" rel="noopener noreferrer">tirwin.in/pulse/1796102142/tech-lab.php</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- IG Slide 4 -->
+          <article class="ig-slide">
+            <img class="bg-photo" src="../images/blog-images/government-policy.png" onerror="this.src='https://tirwin.in/images/blog-images/government-policy.png'" alt="Government & Policy">
+            <div class="ig-scrim">
+              <div class="ig-top-meta">
+                <span class="ig-badge">03 • Government &amp; Policy</span>
+                <span class="ig-count">4/7</span>
+              </div>
+              <div class="ig-bottom">
+                <h3>₹4,288 Cr Terminal Adds 2M TEUs at Kamarajar Port</h3>
+                <p>India approved Ennore’s second PPP container terminal plus ₹450 crore dredging—expanding South India’s gateway capacity as national box traffic targets 40 million TEUs.</p>
+                <a class="ig-watermark" href="https://tirwin.in/pulse/1796102142/government-policy.php" target="_blank" rel="noopener noreferrer">tirwin.in/pulse/1796102142/government-policy.php</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- IG Slide 5 -->
+          <article class="ig-slide">
+            <img class="bg-photo" src="../images/blog-images/best-practices.png" onerror="this.src='https://tirwin.in/images/blog-images/best-practices.png'" alt="Global Best Practices">
+            <div class="ig-scrim">
+              <div class="ig-top-meta">
+                <span class="ig-badge">04 • Global Best Practices</span>
+                <span class="ig-count">5/7</span>
+              </div>
+              <div class="ig-bottom">
+                <h3>Maersk &amp; Adani Launch Butibori–JNPT Container Train</h3>
+                <p>Full-rake rail consolidation from Nagpur’s inland depot directly to JNPT bypasses highway delays, advancing India’s rail-port shift as JNPA handles 1.15 million rail TEUs.</p>
+                <a class="ig-watermark" href="https://tirwin.in/pulse/1796102142/global-best-practices.php" target="_blank" rel="noopener noreferrer">tirwin.in/pulse/1796102142/global-best-practices.php</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- IG Slide 6 -->
+          <article class="ig-slide">
+            <img class="bg-photo" src="../images/blog-images/talent-bench.png" onerror="this.src='https://tirwin.in/images/blog-images/talent-bench.png'" alt="The Talent Bench">
+            <div class="ig-scrim">
+              <div class="ig-top-meta">
+                <span class="ig-badge">05 • The Talent Bench</span>
+                <span class="ig-count">6/7</span>
+              </div>
+              <div class="ig-bottom">
+                <h3>Mentoring &amp; Broader Pathways Build Hybrid Operators</h3>
+                <p>Logistics leaders urge ending rigid hiring checklists—investing in frontline management mentoring and lifelong upskilling to equip multi-skilled Hybrid Operators for digitized supply chains.</p>
+                <a class="ig-watermark" href="https://tirwin.in/pulse/1796102142/talent-bench.php" target="_blank" rel="noopener noreferrer">tirwin.in/pulse/1796102142/talent-bench.php</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- IG Slide 7: CTA -->
+          <article class="ig-slide ig-cover-bg">
+            <div class="ig-scrim" style="background:none;">
+              <div class="ig-top-meta">
+                <span class="ig-badge">@TIRWIN_IN</span>
+                <span class="ig-count">7/7</span>
+              </div>
+              <div class="ig-bottom">
+                <h3 style="font-size:24px;">Read the Complete Intelligence Brief</h3>
+                <p>Full analyst deep-dives &amp; verified industry sources are live now. Tap the Link in Bio or check our Story Highlights for direct one-tap links.</p>
+                <a class="li-outro-cta" style="width:100%; margin-bottom:10px;" href="https://tirwin.in/tirwin-pulse.php" target="_blank" rel="noopener noreferrer">tirwin.in/tirwin-pulse.php →</a>
+                <div class="ig-watermark" style="color:#cbd5e1;">💾 Save &amp; share with your supply chain team</div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="sub-divider"></div>
+
+        <!-- IG 9:16 Stories with Link Stickers -->
+        <div class="carousel-header">
+          <span class="carousel-label">Instagram Story Sequence (5 Vertical Frames with Link Stickers)</span>
+          <div class="carousel-controls">
+            <span class="swipe-hint">Scroll stories</span>
+            <button class="scroll-btn" onclick="scrollTrack('ig-story-track', -270)" aria-label="Scroll Instagram stories left">‹</button>
+            <button class="scroll-btn" onclick="scrollTrack('ig-story-track', 270)" aria-label="Scroll Instagram stories right">›</button>
+          </div>
+        </div>
+
+        <div class="h-track" id="ig-story-track">
+
+          <!-- Story 1 -->
+          <article class="ig-story">
+            <img class="bg-photo" src="../images/blog-images/macro-radar.png" onerror="this.src='https://tirwin.in/images/blog-images/macro-radar.png'" alt="Story 1 Macro Radar">
+            <div class="ig-story-inner">
+              <div>
+                <div class="story-bars"><span class="done"></span><span></span><span></span><span></span><span></span></div>
+                <div class="story-handle"><span class="story-avatar">T</span> tirwin_in • 1/5</div>
+              </div>
+              <div class="story-copy">
+                <span class="story-kicker">🌍 Global Macro-Radar</span>
+                <h4>INDIA–GULF FREIGHT SHOCK</h4>
+                <p>Spot rates hit $6,500–$7,500/FEU + $1,200 Sajaa empty return charges. What JNPA &amp; Mundra exporters must do next 👇</p>
+              </div>
+              <a class="story-sticker" href="https://tirwin.in/pulse/1796102142/global-macro-radar.php" target="_blank" rel="noopener noreferrer">🔗 Read Macro-Radar</a>
+            </div>
+          </article>
+
+          <!-- Story 2 -->
+          <article class="ig-story">
+            <img class="bg-photo" src="../images/blog-images/tech-lab.png" onerror="this.src='https://tirwin.in/images/blog-images/tech-lab.png'" alt="Story 2 Tech Lab">
+            <div class="ig-story-inner">
+              <div>
+                <div class="story-bars"><span class="done"></span><span class="done"></span><span></span><span></span><span></span></div>
+                <div class="story-handle"><span class="story-avatar">T</span> tirwin_in • 2/5</div>
+              </div>
+              <div class="story-copy">
+                <span class="story-kicker">🤖 The Tech Lab</span>
+                <h4>30-SECOND FREIGHT QUOTING</h4>
+                <p>Descartes Spot™ automates 90% of spot RFQs with live carrier APIs &amp; built-in margin controls. See how forwarders win faster 👇</p>
+              </div>
+              <a class="story-sticker" href="https://tirwin.in/pulse/1796102142/tech-lab.php" target="_blank" rel="noopener noreferrer">🔗 Explore Tech Lab</a>
+            </div>
+          </article>
+
+          <!-- Story 3 -->
+          <article class="ig-story">
+            <img class="bg-photo" src="../images/blog-images/government-policy.png" onerror="this.src='https://tirwin.in/images/blog-images/government-policy.png'" alt="Story 3 Government Policy">
+            <div class="ig-story-inner">
+              <div>
+                <div class="story-bars"><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span></div>
+                <div class="story-handle"><span class="story-avatar">T</span> tirwin_in • 3/5</div>
+              </div>
+              <div class="story-copy">
+                <span class="story-kicker">🏛️ Government &amp; Policy</span>
+                <h4>+2 MILLION TEUs AT ENNORE</h4>
+                <p>₹4,288 Cr PPP second container terminal approved at Kamarajar Port as India scales toward 40M TEUs by FY30 👇</p>
+              </div>
+              <a class="story-sticker" href="https://tirwin.in/pulse/1796102142/government-policy.php" target="_blank" rel="noopener noreferrer">🔗 Read Policy Brief</a>
+            </div>
+          </article>
+
+          <!-- Story 4 -->
+          <article class="ig-story">
+            <img class="bg-photo" src="../images/blog-images/best-practices.png" onerror="this.src='https://tirwin.in/images/blog-images/best-practices.png'" alt="Story 4 Global Best Practices">
+            <div class="ig-story-inner">
+              <div>
+                <div class="story-bars"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span></span></div>
+                <div class="story-handle"><span class="story-avatar">T</span> tirwin_in • 4/5</div>
+              </div>
+              <div class="story-copy">
+                <span class="story-kicker">🚆 Global Best Practices</span>
+                <h4>NAGPUR TO JNPT BY FULL RAKE</h4>
+                <p>Maersk &amp; Adani Ports flag off full container train from ICD Butibori—the blueprint for hinterland rail resilience 👇</p>
+              </div>
+              <a class="story-sticker" href="https://tirwin.in/pulse/1796102142/global-best-practices.php" target="_blank" rel="noopener noreferrer">🔗 View Best Practice</a>
+            </div>
+          </article>
+
+          <!-- Story 5 -->
+          <article class="ig-story">
+            <img class="bg-photo" src="../images/blog-images/talent-bench.png" onerror="this.src='https://tirwin.in/images/blog-images/talent-bench.png'" alt="Story 5 Talent Bench">
+            <div class="ig-story-inner">
+              <div>
+                <div class="story-bars"><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span><span class="done"></span></div>
+                <div class="story-handle"><span class="story-avatar">T</span> tirwin_in • 5/5</div>
+              </div>
+              <div class="story-copy">
+                <span class="story-kicker">👥 The Talent Bench</span>
+                <h4>SOLVING THE SKILLS CRUNCH</h4>
+                <p>Why frontline mentoring, aptitude-based hiring &amp; lifelong upskilling are key to building Hybrid Logistics Operators 👇</p>
+              </div>
+              <a class="story-sticker" href="https://tirwin.in/pulse/1796102142/talent-bench.php" target="_blank" rel="noopener noreferrer">🔗 Read Talent Bench</a>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Instagram Caption Box -->
+        <div class="copy-box">
+          <div class="copy-box-head">
+            <h3>Instagram Feed Caption &amp; 15 Hashtags</h3>
+            <button class="copy-btn" onclick="copyText('ig-copy-source', 'Instagram caption copied!')">Copy</button>
+          </div>
+          <pre class="copy-pre" id="ig-copy-source">🚢 December 1, 2026 | TIRWIN PULSE is live!
+
+Five critical shifts every freight forwarder, EXIM shipper, and 3PL leader needs on their radar this fortnight:
+
+1️⃣ Global Macro-Radar: India–Gulf spot rates hit $6,500–$7,500/FEU as booking curbs &amp; $1,200 Sajaa empty box returns squeeze West Coast exporters.
+2️⃣ The Tech Lab: Descartes Spot™ brings live API dynamic rating to forwarders—returning 90% of spot RFQs in under 30 seconds.
+3️⃣ Government &amp; Policy: GoI approves ₹4,288 Cr PPP second container terminal at Kamarajar Port (Ennore), adding 2M TEUs under Maritime India Vision 2030.
+4️⃣ Global Best Practices: Maersk &amp; Adani Ports dispatch a full container train from ICD Butibori (Nagpur) to JNPT, scaling rail-port resilience.
+5️⃣ The Talent Bench: Global logistics leaders call for aptitude-based hiring, line-management mentoring &amp; lifelong upskilling to build “Hybrid Operators.”
+
+👉 Tap the Link in Bio for the full master brief (tirwin.in/tirwin-pulse.php) or head to our Stories right now for direct one-tap links to each category!
+
+💾 Save this carousel for your weekly ops huddle &amp; share it with a supply chain colleague.
+
+#TirwinPulse #LogisticsIntelligence #SupplyChainIndia #FreightForwarding #OceanFreight #GlobalTrade #LogisticsTech #AIinLogistics #PMGatiShakti #MaritimeIndia #MultimodalLogistics #3PL #WarehouseOperations #SupplyChainTalent #EXIMIndia</pre>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="kit-footer">
+    &copy; 2026 Tirwin Management Services (P) Ltd. All rights reserved. &bull;
+    <a href="https://tirwin.in/tirwin-pulse.php" target="_blank" rel="noopener noreferrer">Master Pulse Portal</a> &bull;
+    <a href="01-Dec-2026-tirwin-pulse-latest.html">Email Newsletter Version</a>
+  </footer>
+
+  <div class="toast" id="toast">Copied to clipboard!</div>
+
+<script>
+  // Smooth horizontal scrolling via arrows
+  function scrollTrack(trackId, delta) {
+    const el = document.getElementById(trackId);
+    if (el) el.scrollBy({ left: delta, behavior: 'smooth' });
+  }
+
+  // Channel filter tabs
+  const tabs = document.querySelectorAll('.tab-btn');
+  const sections = document.querySelectorAll('.channel-section');
+  tabs.forEach(btn => {
+    btn.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      sections.forEach(sec => {
+        if (filter === 'all' || sec.dataset.channel === filter) {
+          sec.classList.remove('hidden');
+        } else {
+          sec.classList.add('hidden');
+        }
+      });
+    });
+  });
+
+  // One-click clipboard copy
+  function copyText(elementId, message) {
+    const node = document.getElementById(elementId);
+    if (!node) return;
+    const text = node.innerText;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(() => showToast(message));
+    } else {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast(message);
+    }
+  }
+
+  let toastTimer;
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
+  }
+</script>
+</body>
+</html>
