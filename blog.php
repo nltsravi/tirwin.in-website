@@ -37,6 +37,24 @@
             <div class="container">
                 <div id="blog" class="grid-layout post-3-columns m-b-30" data-item="post-item">
                     
+                    <!-- Awards Card: Mr. Kamal Jain -->
+                    <div class="post-item border">
+                        <div class="post-item-wrap">
+                            <div class="post-image">
+                                <a href="blog/kamal-jain-govindarajan-air-cargo-impact-award-ace-2026.php">
+                                    <img alt="Mr. Kamal Jain receiving the Govindarajan Air Cargo Impact Award at ACE 2026" src="images/blog-images/kamal-jain-govindarajan-air-cargo-impact-award-ace-2026.jpg">
+                                </a>
+                                <span class="post-meta-category"><a href="blog/kamal-jain-govindarajan-air-cargo-impact-award-ace-2026.php">Awards</a></span>
+                            </div>
+                            <div class="post-item-description">
+                                <span class="post-meta-date"><i class="fa fa-calendar-o"></i>Dec 12, 2026</span>
+                                <h2><a href="blog/kamal-jain-govindarajan-air-cargo-impact-award-ace-2026.php">Mr. Kamal Jain Honoured with the Govindarajan Air Cargo Impact Award at ACE 2026</a></h2>
+                                <p>We are proud to confer the Govindarajan Air Cargo Impact Award upon Mr. Kamal Jain of Cargomen Logistics (India) Pvt. Ltd. at the ACE – South East Air Cargo Awards 2026.</p>
+                                <a href="blog/kamal-jain-govindarajan-air-cargo-impact-award-ace-2026.php" class="item-link">Read More <i class="icon-chevron-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
                     <!-- Global Macro-Radar Card -->
                     <div class="post-item border">
                         <div class="post-item-wrap">
