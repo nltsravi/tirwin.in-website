@@ -9,23 +9,29 @@
     .post-item-description {
         text-align: justify;
     }
-    .event-photo-highlight {
-        margin: 30px 0 20px;
+    .award-story-layout {
+        margin-top: 15px;
+    }
+    .event-photo-side {
+        margin: 0 auto 20px;
+        max-width: 240px;
         text-align: center;
     }
-    .event-photo-highlight img {
-        max-width: 100%;
-        max-height: 560px;
-        width: auto;
-        height: auto;
+    .event-photo-side img {
+        display: block;
+        width: 100% !important;
+        height: auto !important;
+        max-height: none !important;
         border-radius: 6px;
         box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
     }
-    .event-photo-highlight figcaption {
+    .event-photo-side figcaption {
         margin-top: 10px;
         font-size: 13px;
+        line-height: 1.4;
         color: #666;
         font-style: italic;
+        text-align: center;
     }
 </style>
 
@@ -97,15 +103,20 @@
                                             </div>
                                         </div>
 
-                                        <p><strong>Congratulations to Mr. Kamal Jain!</strong></p>
-                                        <p>We are proud to confer the Govindarajan Air Cargo Impact Award upon Mr. Kamal Jain of Cargomen Logistics (India) Pvt. Ltd. at the ACE – South East Air Cargo Awards 2026.</p>
-                                        <p>Some contributions go beyond day-to-day operations to influence the direction and progress of an industry. This recognition celebrates Mr. Jain's contribution to the air cargo sector and the mark he has made through his work.</p>
-                                        <p>A well-deserved honour. Congratulations once again!</p>
-
-                                        <figure class="event-photo-highlight">
-                                            <img alt="Mr. Kamal Jain at the 7th ACE South East Air Cargo Conclave and Awards 2026" src="images/blog-images/kamal-jain-ace-south-east-2026-event.jpg">
-                                            <figcaption>Moments from the 7th ACE – South East Air Cargo Conclave &amp; Awards 2026, Chennai.</figcaption>
-                                        </figure>
+                                        <div class="row award-story-layout align-items-start">
+                                            <div class="col-md-8">
+                                                <p><strong>Congratulations to Mr. Kamal Jain!</strong></p>
+                                                <p>We are proud to confer the Govindarajan Air Cargo Impact Award upon Mr. Kamal Jain of Cargomen Logistics (India) Pvt. Ltd. at the ACE – South East Air Cargo Awards 2026.</p>
+                                                <p>Some contributions go beyond day-to-day operations to influence the direction and progress of an industry. This recognition celebrates Mr. Jain's contribution to the air cargo sector and the mark he has made through his work.</p>
+                                                <p>A well-deserved honour. Congratulations once again!</p>
+                                            </div>
+                                            <div class="col-md-4">
+                                                <figure class="event-photo-side">
+                                                    <img alt="Mr. Kamal Jain at the 7th ACE South East Air Cargo Conclave and Awards 2026" src="images/blog-images/kamal-jain-ace-south-east-2026-event.jpg">
+                                                    <figcaption>Moments from the 7th ACE – South East Air Cargo Conclave &amp; Awards 2026, Chennai.</figcaption>
+                                                </figure>
+                                            </div>
+                                        </div>
                                     </div>
                                     <div class="post-tags">
                                         <a href="blog.php">#ACESouthEast2026</a>
