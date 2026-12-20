@@ -27,7 +27,7 @@
                             <li><a href="about/make-in-india.php">Make in India</a></li>
                             <li><a href="about/trailblazing-technology-skilled.php">Trailblazing Technology</a></li>
                             <li><a href="useful-links.php">Useful Links</a></li>
-                            <li><a href="news-room.php">NEWS Room</a></li>
+                            <!-- <li><a href="news-room.php">NEWS Room</a></li> -->
                         </ul>
                     </div>
                 </div>
