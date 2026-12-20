@@ -1,6 +1,6 @@
 <?php include('../include/header.php'); ?>
 <?php
-$issueDate = "01 December 2026";
+$issueDate = "20 December 2026";
 ?>
 <style>
     /* Newsletter Container Styling inside Website Page */
@@ -317,19 +317,19 @@ $issueDate = "01 December 2026";
 
                                             <div class="newsletter-article-card">
                                                 <div class="newsletter-article-title">
-                                                    <a href="pulse/1796102142/global-macro-radar.php">More Pain for India–Gulf Shippers as Booking Curbs, Soaring Spot Rates, and $1,200 Empty Box Return Charges Hit West Coast Exporters</a>
+                                                    <a href="pulse/1797731874/global-macro-radar.php">Gemini Alliance Begins Trans-Suez Transition on AE1, AE2 &amp; AE3 Loops as Strait of Hormuz Volatility, EU–India FTA Talks, and Air Cargo Shifts Reshape 2027 Trade Planning</a>
                                                 </div>
                                                 <div class="newsletter-tag-container">
-                                                    <span class="newsletter-tag">Global Trade Winds</span>
-                                                    <span class="newsletter-tag">India–Gulf Corridor</span>
-                                                    <span class="newsletter-tag">Ocean Freight Rates</span>
+                                                    <span class="newsletter-tag">Trans-Suez Routing</span>
+                                                    <span class="newsletter-tag">EU–India FTA</span>
+                                                    <span class="newsletter-tag">Strait of Hormuz</span>
                                                 </div>
                                                 <p class="newsletter-article-text">
-                                                    <strong>Global Pulse:</strong> Mainline booking curbs by Maersk and Hapag-Lloyd have sharply squeezed container space from JNPA and Mundra to Khor Fakkan, Fujairah, and Sohar, pushing CMA CGM spot rates to $6,500–$7,500 per 40ft box. Compounding freight inflation, carriers have imposed empty container return fees of up to $1,200/FEU at Gulftainer’s Sajaa dry port amid acute UAE yard congestion.
+                                                    <strong>Global Pulse:</strong> Following the ME1 India–Europe shift, Gemini Cooperation’s AE1, AE2, and AE3 loops are transitioning from Cape of Good Hope back to trans-Suez routing subject to Red Sea security. Meanwhile, Strait of Hormuz friction, Mumbai–Navi Mumbai–Chennai air cargo adjustments, and EU–India FTA rules-of-origin preparations are reshaping 2027 supply chain budgets.
                                                 </p>
                                                 <div class="newsletter-article-footer">
-                                                    <a href="pulse/1796102142/global-macro-radar.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
-                                                    <a href="https://theloadstar.com/more-pain-for-india-gulf-shippers-as-costly-box-returns-add-to-rising-rates/" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
+                                                    <a href="pulse/1797731874/global-macro-radar.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
+                                                    <a href="https://www.maersk.com/news/articles/2026/12/02/india-middle-east-and-africa-market-update-december" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
                                                 </div>
                                             </div>
 
@@ -340,19 +340,19 @@ $issueDate = "01 December 2026";
 
                                             <div class="newsletter-article-card">
                                                 <div class="newsletter-article-title">
-                                                    <a href="pulse/1796102142/tech-lab.php">Descartes Launches AI-Enabled Dynamic Spot-Quoting Engine "Descartes Spot" to Compress Freight Forwarder RFQ Turnaround to Under 30 Seconds</a>
+                                                    <a href="pulse/1797731874/tech-lab.php">Inbound Robotics, NPU-Powered Computer Vision, Low-Code Digital Twins &amp; RaaS: How WES Software Orchestration Is Redefining Modern Warehouse Automation</a>
                                                 </div>
                                                 <div class="newsletter-tag-container">
-                                                    <span class="newsletter-tag">Logistics Tech</span>
-                                                    <span class="newsletter-tag">API Spot Rating</span>
-                                                    <span class="newsletter-tag">Freight Forwarding</span>
+                                                    <span class="newsletter-tag">Warehouse Automation</span>
+                                                    <span class="newsletter-tag">WES &amp; Digital Twins</span>
+                                                    <span class="newsletter-tag">RaaS &amp; AMRs</span>
                                                 </div>
                                                 <p class="newsletter-article-text">
-                                                    <strong>Automation Expansion:</strong> Descartes Systems Group unveiled cloud-based Descartes Spot™ to help freight forwarders return 90% of customer spot RFQs within 30 seconds instead of hours or days. Powered by live API-driven carrier rates, schedules, surcharges, and automated margin guardrails on the Global Logistics Network, it eliminates manual spreadsheet quoting bottlenecks.
+                                                    <strong>Automation Expansion:</strong> Warehouse investments are pivoting upstream to inbound depalletizing, case handlers, and AMRs, while Warehouse Execution Systems (WES), low-code digital twins, and NPU-powered computer vision unify multi-vendor floors. CapEx-light Robotics-as-a-Service (RaaS) models are letting 3PLs scale high-speed AS/RS and robotic sorters flexibly.
                                                 </p>
                                                 <div class="newsletter-article-footer">
-                                                    <a href="pulse/1796102142/tech-lab.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
-                                                    <a href="https://www.descartes.com/resources/news/new-descartes-spot-solution-helps-freight-forwarders-capture-more-shipment-opportunities" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
+                                                    <a href="pulse/1797731874/tech-lab.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
+                                                    <a href="https://www.thescxchange.com/tech-infrastructure/technology/7-warehouse-automation-trends-in-2026" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
                                                 </div>
                                             </div>
 
@@ -363,19 +363,19 @@ $issueDate = "01 December 2026";
 
                                             <div class="newsletter-article-card">
                                                 <div class="newsletter-article-title">
-                                                    <a href="pulse/1796102142/government-policy.php">Government Approves ₹4,288 Crore Second Container Terminal at Kamarajar Port (Ennore), Adding 2 Million TEUs Under Maritime India Vision 2030</a>
+                                                    <a href="pulse/1797731874/government-policy.php">Union Cabinet Launches ₹8,872.85 Crore Sagarmala 2.0 (FY 2026–36) to Add 160 MTPA Port Capacity, 18 Island Projects, and Maritime Research Hub at Lothal</a>
                                                 </div>
                                                 <div class="newsletter-tag-container">
-                                                    <span class="newsletter-tag">Kamarajar Port</span>
-                                                    <span class="newsletter-tag">Maritime Vision 2030</span>
-                                                    <span class="newsletter-tag">Port Infrastructure</span>
+                                                    <span class="newsletter-tag">Sagarmala 2.0</span>
+                                                    <span class="newsletter-tag">PM GatiShakti</span>
+                                                    <span class="newsletter-tag">Port Modernization</span>
                                                 </div>
                                                 <p class="newsletter-article-text">
-                                                    <strong>India Focus:</strong> The Government of India approved a ₹4,288.26 crore PPP (DBFOT) second container terminal at Kamarajar Port north of Chennai, plus ₹450 crore for capital dredging, adding 2 million TEUs of annual capacity. As national container traffic hits 25.7 million TEUs (projected to reach 40 million TEUs by FY 2030), the expansion decongests South India’s industrial export belt.
+                                                    <strong>India Focus:</strong> Building on Sagarmala 1.0—which nearly doubled port capacity to 2,762 MMTPA—the 10-year ₹8,872.85 crore Sagarmala 2.0 scheme introduces a dedicated Island Development pillar and 20% cross-pillar flexibility. Targeting 160 MTPA of new capacity across 8 port projects and a Maritime Research Institute at Lothal, it strengthens India’s multimodal export corridors.
                                                 </p>
                                                 <div class="newsletter-article-footer">
-                                                    <a href="pulse/1796102142/government-policy.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
-                                                    <a href="https://indiashippingnews.com/ports/kamarajar-port-expansion-strengthening-indias-container-infrastructure/" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
+                                                    <a href="pulse/1797731874/government-policy.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
+                                                    <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347867" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
                                                 </div>
                                             </div>
 
@@ -386,19 +386,19 @@ $issueDate = "01 December 2026";
 
                                             <div class="newsletter-article-card">
                                                 <div class="newsletter-article-title">
-                                                    <a href="pulse/1796102142/global-best-practices.php">Maersk and Adani Ports Flag Off Full Container Train from ICD Butibori (Nagpur) to JNPT: Scaling Inland Rail-Port Consolidation for Hinterland Resilience</a>
+                                                    <a href="pulse/1797731874/global-best-practices.php">2027 Third-Party Logistics Study Blueprint: Fixing Legacy Data Foundations, Institutionalizing Shipper–3PL Resilience &amp; Combating Rising Freight Fraud</a>
                                                 </div>
                                                 <div class="newsletter-tag-container">
-                                                    <span class="newsletter-tag">Multimodal Routing</span>
-                                                    <span class="newsletter-tag">Rail Freight</span>
-                                                    <span class="newsletter-tag">ICD Consolidation</span>
+                                                    <span class="newsletter-tag">3PL &amp; 4PL Strategy</span>
+                                                    <span class="newsletter-tag">Supply Chain Resilience</span>
+                                                    <span class="newsletter-tag">Freight Fraud Defense</span>
                                                 </div>
                                                 <p class="newsletter-article-text">
-                                                    <strong>Operational Strategy:</strong> A.P. Moller–Maersk and Adani Ports (APSEZ) dispatched a full container train from ICD Butibori near Nagpur directly to JNPT, showcasing how inland dry-port rail consolidation bypasses highway congestion and port-gate queuing. With JNPA handling 1.15 million TEUs by rail across 6,531 rakes in FY 2025–26, collaborative rail-port links are defining hinterland resilience.
+                                                    <strong>Operational Strategy:</strong> Unveiled at CSCMP EDGE by Dr. John Langley, Penske Logistics, and NTT DATA, the 2027 3PL Study identifies data quality and legacy integration as the #1 hurdle to scaling AI. Leading shippers and 3PLs are prioritizing clean data infrastructure, shared-KPI resilience frameworks, and zero-trust verification to combat surging cargo theft and freight fraud.
                                                 </p>
                                                 <div class="newsletter-article-footer">
-                                                    <a href="pulse/1796102142/global-best-practices.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
-                                                    <a href="https://www.maritimegateway.com/maersk-and-adani-ports-dispatch-full-container-train-from-butibori-to-jnpt/" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
+                                                    <a href="pulse/1797731874/global-best-practices.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
+                                                    <a href="https://www.prnewswire.com/news-releases/the-new-third-party-logistics-study-delves-into-strategic-partnerships-supply-chain-resilience-ai-and-freight-fraud-302896942.html" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
                                                 </div>
                                             </div>
 
@@ -409,19 +409,42 @@ $issueDate = "01 December 2026";
 
                                             <div class="newsletter-article-card">
                                                 <div class="newsletter-article-title">
-                                                    <a href="pulse/1796102142/talent-bench.php">Logistics Leaders Call for Coordinated Workforce Investment, Line-Management Capability, and Broader Career Pathways to Solve the Sector’s Skills Challenge</a>
+                                                    <a href="pulse/1797731874/talent-bench.php">India’s Logistics Sector Faces 47 Lakh Workforce Demand by 2030: LSC CEO Calls for Major Skilling Reforms, Digital Workforce Creation &amp; Gender Inclusion</a>
                                                 </div>
                                                 <div class="newsletter-tag-container">
                                                     <span class="newsletter-tag">Logistics Talent</span>
-                                                    <span class="newsletter-tag">Workforce Upskilling</span>
+                                                    <span class="newsletter-tag">LSC Skilling Reforms</span>
                                                     <span class="newsletter-tag">Hybrid Operator</span>
                                                 </div>
                                                 <p class="newsletter-article-text">
-                                                    <strong>Workforce Trend:</strong> At Logistics UK’s “Learning to Lead” roundtable during Get the Nation Learning Week, employers, educators, and policymakers urged dismantling inflexible hiring practices in favor of aptitude-based entry, strong line-management mentoring, and lifelong upskilling pathways—essential levers for cultivating multi-skilled “Hybrid Operators” across digitized multimodal supply chains.
+                                                    <strong>Workforce Trend:</strong> Speaking at LogiMAT India in Mumbai, Logistics Sector Skill Council CEO Ravikanth Yamarthy warned that India needs 47 lakh additional logistics workers by 2030. Backed by LSC–industry skilling reforms and the “Sagar Pe Samman” gender-inclusion drive, enterprises are accelerating digital apprenticeships to cultivate tech-ready “Hybrid Operators.”
                                                 </p>
                                                 <div class="newsletter-article-footer">
-                                                    <a href="pulse/1796102142/talent-bench.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
-                                                    <a href="https://logistics.org.uk/blog/logistics-uk-logistics-leaders-call-for-greater-investment-in-workforce-development-to-tackle-future-skills-challenge/" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
+                                                    <a href="pulse/1797731874/talent-bench.php" class="newsletter-read-more">Read Full Analysis &rarr;</a>
+                                                    <a href="https://economictimes.indiatimes.com/news/india/india-needs-major-skilling-reforms-to-bridge-47-lakh-workforce-gap-in-logistics-sector/articleshow/127933393.cms" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Original Source</a>
+                                                </div>
+                                            </div>
+
+                                            <!-- SECTION 6 -->
+                                            <div class="newsletter-section-header">
+                                                <h2 class="newsletter-section-title">6. Tirwin Spotlight — Industry Recognition</h2>
+                                            </div>
+
+                                            <div class="newsletter-article-card">
+                                                <div class="newsletter-article-title">
+                                                    <a href="blog/kamal-jain-govindarajan-air-cargo-impact-award-ace-2026.php">Mr. Kamal Jain Honoured with the Govindarajan Air Cargo Impact Award at ACE – South East Air Cargo Awards 2026</a>
+                                                </div>
+                                                <div class="newsletter-tag-container">
+                                                    <span class="newsletter-tag">ACE South East 2026</span>
+                                                    <span class="newsletter-tag">Air Cargo Impact Award</span>
+                                                    <span class="newsletter-tag">Govindarajan Award</span>
+                                                </div>
+                                                <p class="newsletter-article-text">
+                                                    <strong>Tirwin Spotlight:</strong> Tirwin Management Services proudly conferred the Govindarajan Air Cargo Impact Award upon Mr. Kamal Jain of Cargomen Logistics (India) Pvt. Ltd. at the 7th ACE – South East Air Cargo Conclave &amp; Awards 2026 in Chennai—celebrating contributions that go beyond day-to-day operations to shape the direction and progress of India’s air cargo industry.
+                                                </p>
+                                                <div class="newsletter-article-footer">
+                                                    <a href="blog/kamal-jain-govindarajan-air-cargo-impact-award-ace-2026.php" class="newsletter-read-more">Read Full Story &rarr;</a>
+                                                    <a href="https://tirwin.in/blog/kamal-jain-govindarajan-air-cargo-impact-award-ace-2026.php" target="_blank" class="newsletter-source-btn"><i class="fa fa-external-link"></i> View Blog Post</a>
                                                 </div>
                                             </div>
 
@@ -433,16 +456,16 @@ $issueDate = "01 December 2026";
                                                     <tr>
                                                         <td align="center">
                                                             <!-- Feedback Reaction Buttons -->
-                                                            <a href="contact.php?feedback=insightful&issue=50" class="newsletter-feedback-btn" target="_blank">
+                                                            <a href="contact.php?feedback=insightful&issue=51" class="newsletter-feedback-btn" target="_blank">
                                                                 🤩 Insightful
                                                             </a>
-                                                            <a href="contact.php?feedback=good&issue=50" class="newsletter-feedback-btn" target="_blank">
+                                                            <a href="contact.php?feedback=good&issue=51" class="newsletter-feedback-btn" target="_blank">
                                                                 👍 Good
                                                             </a>
-                                                            <a href="contact.php?feedback=okay&issue=50" class="newsletter-feedback-btn" target="_blank">
+                                                            <a href="contact.php?feedback=okay&issue=51" class="newsletter-feedback-btn" target="_blank">
                                                                 😐 Average
                                                             </a>
-                                                            <a href="contact.php?feedback=needs-work&issue=50" class="newsletter-feedback-btn" target="_blank">
+                                                            <a href="contact.php?feedback=needs-work&issue=51" class="newsletter-feedback-btn" target="_blank">
                                                                 👎 Needs Work
                                                             </a>
                                                         </td>
